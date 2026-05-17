@@ -8,18 +8,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#ffffff;
-  --bg2:#f7f3ff;
-  --bg3:#ede6fa;
-  --primary:#2c054f;
-  --primary-mid:#4a1080;
-  --accent:#8d69ac;
-  --accent-l:#b89ed0;
-  --gold:#c8920a;
-  --gold-btn:#d4a843;
-  --gold-bg:#fdf6e0;
-  --text:#1a0a2e;
-  --muted:#6b5a8a;
+  --bg:#ffffff; --bg2:#f7f3ff; --bg3:#ede6fa;
+  --primary:#2c054f; --primary-mid:#4a1080;
+  --accent:#8d69ac; --accent-l:#b89ed0;
+  --gold:#c8920a; --gold-btn:#d4a843; --gold-bg:#fdf6e0;
+  --text:#1a0a2e; --muted:#6b5a8a;
   --border:rgba(44,5,79,0.1);
   --shadow:0 4px 28px rgba(44,5,79,0.09);
   --shadow-lg:0 8px 48px rgba(44,5,79,0.14);
@@ -31,432 +24,214 @@ body.lang-ar{direction:rtl;font-family:'Tajawal',sans-serif;font-size:17px;line-
 body.lang-en{direction:ltr;font-family:'Inter',sans-serif;font-size:16px;line-height:1.7;}
 body.lang-en .ar{display:none!important;}
 body.lang-ar .en{display:none!important;}
-
 .icon{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;display:inline-block;vertical-align:middle;flex-shrink:0;}
 .icon-lg{width:26px;height:26px;}
-
-/* LOGO BAR */
-.logo-bar{
-  background:var(--primary);
-  padding:12px 60px;
-  display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;
-}
-.lb-logo{height:42px;max-width:130px;object-fit:contain;filter:brightness(0) invert(1);opacity:0.9;transition:opacity 0.2s;}
-.lb-logo:hover{opacity:1;}
-.lb-logo.main{height:50px;max-width:160px;}
 
 /* NAV */
 nav{
   position:sticky;top:0;z-index:1000;
   background:rgba(255,255,255,0.97);
   border-bottom:1px solid var(--border);
-  padding:14px 60px;
+  padding:10px 60px;
   display:flex;align-items:center;justify-content:space-between;
   backdrop-filter:blur(10px);
   box-shadow:0 2px 20px rgba(44,5,79,0.06);
-  transition:padding 0.2s;
 }
-.nav-logo{height:34px;object-fit:contain;}
-.nav-links{display:flex;gap:28px;list-style:none;align-items:center;}
+.nav-logo{height:38px;object-fit:contain;}
+.nav-links{display:flex;gap:24px;list-style:none;align-items:center;}
 .nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;transition:color 0.2s;}
 .nav-links a:hover{color:var(--primary);}
+.nav-end{display:flex;align-items:center;gap:16px;}
+.nav-partner-logo{height:62px;max-width:150px;object-fit:contain;}
 .lang-toggle{
   background:var(--bg2);border:1.5px solid var(--border);
   color:var(--accent);padding:7px 18px;border-radius:100px;
-  font-size:13px;font-weight:700;cursor:pointer;transition:all 0.2s;
+  font-size:13px;font-weight:700;cursor:pointer;transition:all 0.2s;white-space:nowrap;
 }
 .lang-toggle:hover{background:var(--bg3);color:var(--primary);}
-.nav-cta{
-  background:var(--primary)!important;color:#fff!important;
-  padding:9px 22px;border-radius:7px;font-weight:700!important;font-size:14px!important;
-}
+.nav-cta{background:var(--primary)!important;color:#fff!important;padding:9px 22px;border-radius:7px;font-weight:700!important;font-size:14px!important;}
 .nav-cta:hover{background:var(--primary-mid)!important;}
 
 /* HERO */
-.hero{
-  padding:80px 60px 60px;
-  background:linear-gradient(135deg,#fff 0%,var(--bg2) 100%);
-  overflow:hidden;position:relative;
-}
-.hero::before{
-  content:'';position:absolute;
-  top:-120px;inset-inline-end:-120px;
-  width:500px;height:500px;border-radius:50%;
-  background:radial-gradient(circle,rgba(141,105,172,0.12) 0%,transparent 70%);
-  pointer-events:none;
-}
-.hero-inner{
-  max-width:1160px;margin:0 auto;
-  display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;
-}
-.hero-badge{
-  display:inline-flex;align-items:center;gap:8px;
-  background:var(--gold-bg);border:1.5px solid rgba(200,146,10,0.35);
-  color:var(--gold);font-size:13px;font-weight:700;letter-spacing:0.08em;
-  padding:8px 20px;border-radius:100px;margin-bottom:24px;
-}
+.hero{padding:80px 60px 60px;background:linear-gradient(135deg,#fff 0%,var(--bg2) 100%);overflow:hidden;position:relative;}
+.hero::before{content:'';position:absolute;top:-120px;inset-inline-end:-120px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(141,105,172,0.12) 0%,transparent 70%);pointer-events:none;}
+.hero-inner{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--gold-bg);border:1.5px solid rgba(200,146,10,0.35);color:var(--gold);font-size:13px;font-weight:700;letter-spacing:0.08em;padding:8px 20px;border-radius:100px;margin-bottom:24px;}
 body.lang-ar .hero-badge{letter-spacing:0;}
-h1.hero-title{
-  font-size:clamp(38px,5.5vw,72px);
-  font-weight:900;line-height:1.1;letter-spacing:-0.02em;
-  color:var(--primary);margin-bottom:20px;
-}
+h1.hero-title{font-size:clamp(38px,5.5vw,72px);font-weight:900;line-height:1.1;letter-spacing:-0.02em;color:var(--primary);margin-bottom:20px;}
 body.lang-en h1.hero-title{font-family:'Space Grotesk',sans-serif;font-weight:700;}
 body.lang-ar h1.hero-title{font-family:'Tajawal',sans-serif;letter-spacing:0;}
 .gold-txt{color:var(--gold);}
 .hero-sub{font-size:17px;line-height:1.75;color:var(--muted);max-width:520px;margin-bottom:36px;}
-body.lang-en .hero-sub{font-size:16px;}
 .hero-btns{display:flex;gap:14px;flex-wrap:wrap;}
-.btn-primary{
-  background:var(--primary);color:#fff;
-  padding:14px 32px;border-radius:8px;font-weight:700;font-size:15px;
-  text-decoration:none;display:inline-block;transition:all 0.2s;
-}
+.btn-primary{background:var(--primary);color:#fff;padding:14px 32px;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none;display:inline-block;transition:all 0.2s;}
 .btn-primary:hover{background:var(--primary-mid);transform:translateY(-2px);box-shadow:0 8px 28px rgba(44,5,79,0.3);}
-.btn-outline{
-  border:2px solid var(--border);color:var(--primary);background:transparent;
-  padding:13px 30px;border-radius:8px;font-weight:600;font-size:15px;
-  text-decoration:none;display:inline-block;transition:all 0.2s;
-}
+.btn-outline{border:2px solid var(--border);color:var(--primary);background:transparent;padding:13px 30px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;display:inline-block;transition:all 0.2s;}
 .btn-outline:hover{border-color:var(--accent);background:var(--bg2);}
-.hero-photo{
-  border-radius:20px;overflow:hidden;
-  box-shadow:var(--shadow-lg);
-  position:relative;
-}
+.hero-photo{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);position:relative;}
 .hero-photo img{width:100%;height:460px;object-fit:cover;display:block;}
-.hero-photo-badge{
-  position:absolute;bottom:20px;
-  inset-inline-start:20px;
-  background:rgba(44,5,79,0.92);backdrop-filter:blur(8px);
-  color:#fff;padding:10px 16px;border-radius:10px;
-  font-size:13px;
-}
-body.lang-ar .hero-photo-badge{font-family:'Tajawal',sans-serif;}
+.hero-photo-badge{position:absolute;bottom:20px;inset-inline-start:20px;background:rgba(44,5,79,0.92);backdrop-filter:blur(8px);color:#fff;padding:10px 16px;border-radius:10px;font-size:13px;}
 
-/* VIDEO SECTION */
-.video-sec{
-  background:var(--primary);
-  padding:72px 60px;
-  text-align:center;
-}
+/* VIDEO */
+.video-sec{background:var(--primary);padding:72px 60px;text-align:center;}
 .video-sec .sec-label{color:rgba(255,255,255,0.55);}
 .video-sec .sec-title{color:#fff;max-width:600px;margin:0 auto 36px;}
-.video-wrap{
-  max-width:900px;margin:0 auto;
-  border-radius:18px;overflow:hidden;
-  box-shadow:0 16px 60px rgba(0,0,0,0.5);
-  position:relative;
-  padding-bottom:50.625%;height:0;
-}
-.video-wrap iframe{
-  position:absolute;top:0;left:0;
-  width:100%;height:100%;
-  border:none;
-}
+.video-wrap{max-width:900px;margin:0 auto;border-radius:18px;overflow:hidden;box-shadow:0 16px 60px rgba(0,0,0,0.5);position:relative;padding-bottom:50.625%;height:0;}
+.video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none;}
 
 /* STATS */
-.stats-bar{
-  background:var(--bg2);
-  border-top:1px solid var(--border);
-  border-bottom:1px solid var(--border);
-  padding:36px 60px;
-  display:flex;justify-content:center;gap:64px;flex-wrap:wrap;
-}
+.stats-bar{background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:36px 60px;display:flex;justify-content:center;gap:64px;flex-wrap:wrap;position:relative;overflow:hidden;}
+.stats-bar::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(141,105,172,0.06) 0%,transparent 70%);pointer-events:none;}
 .stat{text-align:center;}
-.stat-n{
-  font-size:46px;font-weight:900;color:var(--primary);line-height:1;
-  font-family:'Tajawal',sans-serif;
-}
+.stat-n{font-size:46px;font-weight:900;color:var(--primary);line-height:1;font-family:'Tajawal',sans-serif;}
 body.lang-en .stat-n{font-family:'Space Grotesk',sans-serif;}
 .stat-l{font-size:13px;color:var(--muted);margin-top:6px;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;}
 body.lang-ar .stat-l{letter-spacing:0;font-size:14px;}
 
 /* SHARED */
 .sec{padding:96px 60px;}
-.sec.alt{background:var(--bg2);}
+.sec.alt{background:#ffffff;}
 .container{max-width:1160px;margin:0 auto;}
-.sec-label{
-  font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;
-  color:var(--gold);margin-bottom:14px;display:block;
-}
-body.lang-ar .sec-label{letter-spacing:0;font-size:14px;}
-.sec-title{
-  font-size:clamp(28px,3.8vw,50px);font-weight:800;
-  line-height:1.12;letter-spacing:-0.02em;margin-bottom:16px;color:var(--primary);
-}
+.sec-label{font-size:14px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;display:block;}
+body.lang-ar .sec-label{letter-spacing:0;font-size:16px;}
+.sec-title{font-size:clamp(28px,3.8vw,50px);font-weight:800;line-height:1.12;letter-spacing:-0.02em;margin-bottom:16px;color:var(--primary);}
 body.lang-ar .sec-title{font-family:'Tajawal',sans-serif;letter-spacing:0;font-weight:900;}
 body.lang-en .sec-title{font-family:'Space Grotesk',sans-serif;font-weight:700;}
 .sec-body{font-size:17px;line-height:1.78;color:var(--muted);}
 body.lang-en .sec-body{font-size:16px;}
-
 .divider{height:1px;background:var(--border);margin:0 60px;}
-
-/* TWO-COL */
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;}
 .img-wrap{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);}
 .img-wrap img{width:100%;height:480px;object-fit:cover;display:block;}
 
-/* SHAHIN BOX */
-.shahin-box{
-  background:var(--bg2);
-  border-inline-start:4px solid var(--gold-btn);
-  padding:20px 24px;border-radius:0 12px 12px 0;
-  margin-top:28px;
-}
-body.lang-ar .shahin-box{border-radius:12px 0 0 12px;}
-.shahin-box .arabic-word{font-size:22px;color:var(--primary);font-weight:800;margin-bottom:6px;font-family:'Tajawal',sans-serif;}
-.shahin-box p{font-size:15px;color:var(--muted);line-height:1.7;}
-
 /* COMPETITION */
-.comp-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;}
 .comp-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
 .cp{border-radius:12px;overflow:hidden;box-shadow:var(--shadow);}
 .cp img{width:100%;height:190px;object-fit:cover;display:block;transition:transform 0.4s;}
 .cp:hover img{transform:scale(1.05);}
 .cp.tall{grid-row:span 2;}
 .cp.tall img{height:392px;}
-.fact-list{display:flex;flex-direction:column;gap:24px;}
+.shell-logo-big{height:100px;object-fit:contain;margin-bottom:20px;display:block;transition:filter 0.3s;}
+.shell-logo-big:hover{filter:drop-shadow(0 4px 20px rgba(212,168,67,0.45));}
+.fact-list{display:flex;flex-direction:column;gap:22px;}
 .fact{display:flex;gap:16px;align-items:flex-start;}
-.fact-icon-wrap{
-  width:48px;height:48px;border-radius:13px;flex-shrink:0;
-  background:var(--bg3);border:1px solid var(--border);
-  display:flex;align-items:center;justify-content:center;color:var(--primary);
-}
+.fact-icon-wrap{width:48px;height:48px;border-radius:13px;flex-shrink:0;background:var(--bg3);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--primary);}
 .fact h4{font-size:16px;font-weight:700;color:var(--primary);margin-bottom:4px;}
 body.lang-ar .fact h4{font-size:17px;}
 .fact p{font-size:14px;color:var(--muted);line-height:1.65;}
 body.lang-ar .fact p{font-size:15px;}
-.shell-logo-row{
-  display:flex;align-items:center;gap:16px;
-  background:var(--bg2);border:1px solid var(--border);
-  border-radius:12px;padding:16px 20px;margin-bottom:28px;
-}
-.shell-comp-logo{height:48px;object-fit:contain;}
 
-/* TIMELINE */
-.tl-outer{position:relative;margin-top:52px;max-width:880px;margin-inline:auto;}
-.tl-spine{
-  position:absolute;inset-inline-start:50%;transform:translateX(-50%);
-  top:24px;bottom:0;width:2px;
-  background:linear-gradient(to bottom,var(--gold-btn),var(--border) 80%);
+/* SHELL PARTNERS MARQUEE */
+.marquee-sec{background:#fff;padding:40px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;position:relative;}
+.marquee-sec::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(141,105,172,0.05) 0%,transparent 60%),radial-gradient(ellipse at 70% 50%,rgba(44,5,79,0.04) 0%,transparent 60%);pointer-events:none;}
+.marquee-label{text-align:center;font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-bottom:20px;}
+body.lang-ar .marquee-label{letter-spacing:0;font-size:13px;}
+.marquee-track-outer{overflow:hidden;position:relative;}
+.marquee-track{display:flex;align-items:center;gap:44px;width:max-content;animation:marqueeScroll 35s linear infinite;}
+.marquee-track:hover{animation-play-state:paused;}
+@keyframes marqueeScroll{
+  0%{transform:translateX(0);}
+  100%{transform:translateX(-33.3333%);}
 }
-.tl-items{display:flex;flex-direction:column;}
-.tl-item{
-  display:grid;grid-template-columns:1fr 56px 1fr;
-  padding-bottom:44px;position:relative;
-}
-.tl-left{text-align:end;padding-inline-end:28px;padding-top:2px;}
-.tl-right{padding-inline-start:28px;padding-top:2px;}
-.tl-dot-col{display:flex;justify-content:center;}
-.tl-dot{
-  width:20px;height:20px;border-radius:50%;
-  border:2.5px solid var(--border);background:#fff;
-  margin-top:4px;flex-shrink:0;transition:all 0.3s;
-}
-.tl-item.now .tl-dot{
-  background:var(--gold-btn);border-color:var(--gold-btn);
-  box-shadow:0 0 0 7px rgba(212,168,67,0.18),0 0 18px rgba(212,168,67,0.35);
-}
-.tl-item.future .tl-dot{border-color:rgba(141,105,172,0.3);}
-.tl-date{font-size:13px;font-weight:700;color:var(--gold);margin-bottom:5px;letter-spacing:0.04em;}
-body.lang-ar .tl-date{letter-spacing:0;}
-.tl-h{font-size:17px;font-weight:800;color:var(--primary);margin-bottom:4px;}
-body.lang-ar .tl-h{font-size:18px;font-family:'Tajawal',sans-serif;}
-.tl-p{font-size:14px;color:var(--muted);line-height:1.6;}
-body.lang-ar .tl-p{font-size:15px;}
-.now-badge{
-  display:inline-block;background:var(--gold-bg);
-  border:1px solid rgba(200,146,10,0.4);color:var(--gold);
-  font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;
-  padding:3px 10px;border-radius:100px;margin-bottom:5px;
-}
-body.lang-ar .now-badge{letter-spacing:0;font-size:12px;}
-.tl-item.future .tl-h,.tl-item.future .tl-p,.tl-item.future .tl-date{opacity:0.4;}
+.m-logo{height:72px;max-width:200px;object-fit:contain;filter:grayscale(0.1);opacity:0.82;flex-shrink:0;transition:opacity 0.3s,transform 0.3s,filter 0.3s;}
+.m-logo:hover{opacity:1;filter:grayscale(0);transform:scale(1.08);}
 
-/* WHAT WE NEED */
-.needs-intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;margin-bottom:52px;}
-.needs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:48px;}
-.need-summary{
-  background:#fff;border:1.5px solid var(--border);border-radius:14px;
-  padding:22px 20px;cursor:pointer;
-  transition:all 0.2s;
-  display:flex;flex-direction:column;gap:8px;
-}
-.need-summary:hover{border-color:var(--accent);box-shadow:var(--shadow);transform:translateY(-3px);}
-.need-summary-icon{
-  width:44px;height:44px;border-radius:11px;
-  background:var(--bg2);border:1px solid var(--border);
-  display:flex;align-items:center;justify-content:center;color:var(--primary);
-}
-.need-summary h4{font-size:16px;font-weight:700;color:var(--primary);}
-body.lang-ar .need-summary h4{font-size:17px;}
-.need-summary p{font-size:13px;color:var(--muted);line-height:1.5;}
-body.lang-ar .need-summary p{font-size:14px;}
-.acc-wrap{display:flex;flex-direction:column;gap:10px;}
-.acc-item{border:1.5px solid var(--border);border-radius:14px;overflow:hidden;background:#fff;transition:border-color 0.2s;}
-.acc-item.open{border-color:var(--accent);}
-.acc-header{
-  width:100%;padding:18px 22px;
-  display:flex;align-items:center;gap:14px;
-  background:transparent;border:none;cursor:pointer;
-  text-align:inherit;transition:background 0.2s;
-}
-.acc-header:hover{background:var(--bg2);}
-.acc-title-wrap{flex:1;}
-.acc-title{font-size:16px;font-weight:700;color:var(--primary);}
-body.lang-ar .acc-title{font-size:17px;font-family:'Tajawal',sans-serif;}
-.acc-sub{font-size:13px;color:var(--muted);margin-top:2px;}
-body.lang-ar .acc-sub{font-size:14px;}
-.acc-chevron{
-  width:20px;height:20px;color:var(--accent);flex-shrink:0;
-  transition:transform 0.3s;
-}
-.acc-item.open .acc-chevron{transform:rotate(180deg);}
-.acc-body{
-  max-height:0;overflow:hidden;
-  transition:max-height 0.4s ease,padding 0.3s;
-}
-.acc-item.open .acc-body{max-height:400px;}
-.acc-content{
-  padding:0 22px 22px;
-  border-top:1px solid var(--border);
-  display:grid;grid-template-columns:1fr 1fr;gap:10px;
-  padding-top:16px;
-}
-.acc-detail{
-  display:flex;gap:10px;align-items:flex-start;
-  background:var(--bg2);border-radius:8px;padding:12px 14px;
-}
-.acc-dot{width:8px;height:8px;border-radius:50%;background:var(--gold-btn);flex-shrink:0;margin-top:6px;}
-.acc-detail-text{font-size:14px;color:var(--muted);line-height:1.5;}
-body.lang-ar .acc-detail-text{font-size:15px;}
-.acc-detail-text strong{color:var(--primary);display:block;font-weight:700;margin-bottom:2px;}
+/* WHY SUPPORT */
+.why-points{display:flex;flex-direction:column;gap:16px;margin-top:28px;}
+.why-point{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;background:#fff;border:1.5px solid var(--border);border-radius:14px;transition:all 0.2s;}
+.why-point:hover{border-color:var(--accent-l);box-shadow:var(--shadow);}
+.why-icon{width:44px;height:44px;border-radius:12px;flex-shrink:0;background:var(--bg2);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--primary);}
+.why-point h4{font-size:16px;font-weight:700;color:var(--primary);margin-bottom:5px;}
+body.lang-ar .why-point h4{font-size:17px;}
+.why-point p{font-size:14px;color:var(--muted);line-height:1.6;}
+body.lang-ar .why-point p{font-size:15px;}
 
-/* OPPORTUNITY */
-.opp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:52px;}
-.opp-card{
-  background:#fff;border:1.5px solid var(--border);border-radius:16px;
-  padding:30px 24px;transition:all 0.3s;
-}
-.opp-card:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:var(--shadow);}
-.opp-card-icon{
-  width:50px;height:50px;border-radius:13px;
-  background:var(--bg2);border:1px solid var(--border);
-  display:flex;align-items:center;justify-content:center;color:var(--primary);margin-bottom:16px;
-}
-.opp-card h3{font-size:18px;font-weight:700;color:var(--primary);margin-bottom:10px;}
-body.lang-ar .opp-card h3{font-size:19px;}
-.opp-card p{font-size:14px;color:var(--muted);line-height:1.65;}
-body.lang-ar .opp-card p{font-size:15px;}
-.shell-callout{
-  margin-top:36px;
-  background:var(--gold-bg);
-  border:1.5px solid rgba(200,146,10,0.3);border-radius:16px;
-  padding:36px 40px;display:flex;gap:24px;align-items:flex-start;
-}
-.shell-callout-icon{
-  width:52px;height:52px;border-radius:13px;flex-shrink:0;
-  background:rgba(200,146,10,0.12);border:1px solid rgba(200,146,10,0.25);
-  display:flex;align-items:center;justify-content:center;color:var(--gold);
-}
-.shell-callout h3{font-size:20px;font-weight:700;color:var(--primary);margin-bottom:8px;}
-body.lang-ar .shell-callout h3{font-size:21px;}
-.shell-callout p{font-size:15px;color:var(--muted);line-height:1.68;}
-body.lang-ar .shell-callout p{font-size:16px;}
+/* HORIZONTAL TIMELINE — fixed alignment */
+.tl-h-outer{margin-top:52px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--accent-l) var(--bg2);padding-bottom:20px;}
+.tl-h-outer::-webkit-scrollbar{height:5px;}
+.tl-h-outer::-webkit-scrollbar-track{background:var(--bg2);border-radius:10px;}
+.tl-h-outer::-webkit-scrollbar-thumb{background:var(--accent-l);border-radius:10px;}
+.tl-h-track{display:flex;align-items:flex-start;position:relative;min-width:980px;padding:0 60px;}
+/* line sits at: badge-area(30) + gap(10) + dot-center(10) = 50px */
+.tl-h-line{position:absolute;top:50px;left:80px;right:80px;height:2px;background:linear-gradient(to right,var(--gold-btn) 0%,var(--accent-l) 65%,var(--border) 100%);z-index:0;}
+.tl-h-item{flex:1;display:flex;flex-direction:column;align-items:center;position:relative;z-index:1;}
+/* consistent height above every dot so all dots are on same horizontal */
+.tl-h-top{height:30px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:10px;}
+.tl-h-now-badge{display:inline-block;background:var(--gold-bg);border:1px solid rgba(200,146,10,0.4);color:var(--gold);font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:4px 12px;border-radius:100px;}
+body.lang-ar .tl-h-now-badge{letter-spacing:0;}
+.tl-h-dot{width:20px;height:20px;border-radius:50%;border:2.5px solid var(--border);background:#fff;flex-shrink:0;margin-bottom:16px;transition:all 0.3s;}
+.tl-h-item.now .tl-h-dot{background:var(--gold-btn);border-color:var(--gold-btn);box-shadow:0 0 0 7px rgba(212,168,67,0.18),0 0 18px rgba(212,168,67,0.35);}
+.tl-h-item.future .tl-h-dot{border-color:rgba(141,105,172,0.3);}
+.tl-h-content{text-align:center;padding:0 8px;}
+.tl-h-date{font-size:12px;font-weight:700;color:var(--gold);margin-bottom:6px;}
+.tl-h-h{font-size:14px;font-weight:800;color:var(--primary);margin-bottom:5px;line-height:1.3;}
+body.lang-ar .tl-h-h{font-family:'Tajawal',sans-serif;font-size:15px;}
+.tl-h-p{font-size:12px;color:var(--muted);line-height:1.55;max-width:165px;}
+body.lang-ar .tl-h-p{font-size:13px;}
+.tl-h-item.future .tl-h-h,.tl-h-item.future .tl-h-p,.tl-h-item.future .tl-h-date{opacity:0.45;}
+
+/* HELP ACCORDION */
+.help-intro{text-align:center;max-width:640px;margin:0 auto 44px;}
+.help-acc{display:flex;flex-direction:column;gap:12px;}
+.help-acc-item{border:1.5px solid var(--border);border-radius:16px;overflow:hidden;background:#fff;transition:border-color 0.2s,box-shadow 0.2s;}
+.help-acc-item.open{border-color:var(--accent);box-shadow:var(--shadow);}
+.help-acc-header{width:100%;padding:22px 26px;display:flex;align-items:center;gap:18px;background:transparent;border:none;cursor:pointer;text-align:inherit;transition:background 0.2s;}
+.help-acc-header:hover{background:var(--bg2);}
+.help-acc-icon{width:54px;height:54px;border-radius:14px;flex-shrink:0;background:var(--bg2);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--primary);transition:background 0.2s;}
+.help-acc-item.open .help-acc-icon{background:var(--bg3);border-color:var(--accent-l);}
+.help-acc-title-wrap{flex:1;}
+.help-acc-title{font-size:19px;font-weight:800;color:var(--primary);}
+body.lang-ar .help-acc-title{font-size:20px;font-family:'Tajawal',sans-serif;}
+.help-acc-sub{font-size:13px;color:var(--muted);margin-top:3px;}
+body.lang-ar .help-acc-sub{font-size:14px;}
+.help-acc-chevron{width:22px;height:22px;color:var(--accent);flex-shrink:0;margin-inline-start:auto;transition:transform 0.35s;}
+.help-acc-item.open .help-acc-chevron{transform:rotate(180deg);}
+.help-acc-body{max-height:0;overflow:hidden;transition:max-height 0.45s ease;}
+.help-acc-item.open .help-acc-body{max-height:900px;}
+.help-acc-content{padding:0 26px 26px;border-top:1px solid var(--border);padding-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.help-item{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;background:var(--bg2);border-radius:10px;}
+.hi-dot{width:8px;height:8px;border-radius:50%;background:var(--gold-btn);flex-shrink:0;margin-top:6px;}
+.hi-text{font-size:13px;color:var(--muted);line-height:1.5;}
+body.lang-ar .hi-text{font-size:14px;}
+.hi-text strong{color:var(--primary);display:block;font-weight:700;margin-bottom:2px;}
 
 /* SPONSORSHIP */
-.sponsor-head{text-align:center;max-width:600px;margin:0 auto 56px;}
+.sponsor-head{text-align:center;max-width:600px;margin:0 auto 52px;}
 .sponsor-head .sec-body{margin-top:14px;text-align:center;}
-.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
-.tier{
-  background:#fff;border:1.5px solid var(--border);border-radius:18px;
-  padding:28px 20px;display:flex;flex-direction:column;
-  transition:transform 0.3s,box-shadow 0.3s;
-  position:relative;overflow:hidden;
-}
-.tier:hover{transform:translateY(-7px);box-shadow:var(--shadow-lg);}
-.tier.top{
-  background:linear-gradient(145deg,var(--primary) 0%,#4a0e85 100%);
-  color:#fff;border-color:transparent;
-}
-.tier.top::before{
-  content:'';position:absolute;
-  top:0;inset-inline-end:0;
-  width:0;height:0;border-style:solid;
-  border-width:0 56px 56px 0;
-  border-color:transparent var(--gold-btn) transparent transparent;
-}
-body.lang-ar .tier.top::before{
-  border-width:0 0 56px 56px;
-  border-color:transparent transparent transparent var(--gold-btn);
-  inset-inline-end:auto;inset-inline-start:0;
-}
-.tier-icon{
-  width:46px;height:46px;border-radius:12px;flex-shrink:0;
-  display:flex;align-items:center;justify-content:center;margin-bottom:16px;
-  background:var(--bg2);border:1px solid var(--border);color:var(--primary);
-}
-.tier.top .tier-icon{background:rgba(255,255,255,0.15);border-color:rgba(255,255,255,0.2);color:#fff;}
+.tier-title-wrap{background:linear-gradient(135deg,var(--primary) 0%,#4a0e85 100%);border-radius:20px;padding:40px 48px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;margin-bottom:20px;position:relative;overflow:hidden;}
+.tier-title-wrap::before{content:'';position:absolute;top:-60px;inset-inline-end:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(212,168,67,0.18) 0%,transparent 70%);pointer-events:none;}
+.tier-title-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(212,168,67,0.2);border:1px solid rgba(212,168,67,0.4);color:var(--gold-btn);font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:5px 14px;border-radius:100px;margin-bottom:14px;}
+body.lang-ar .tier-title-badge{letter-spacing:0;}
+.tier-title-wrap h3{font-size:32px;font-weight:900;color:#fff;margin-bottom:10px;line-height:1.1;}
+body.lang-ar .tier-title-wrap h3{font-size:34px;font-family:'Tajawal',sans-serif;}
+.tier-title-wrap .tier-seats-t{font-size:14px;color:rgba(255,255,255,0.55);margin-bottom:20px;}
+.tier-title-perks{list-style:none;display:flex;flex-direction:column;gap:9px;}
+.tier-title-perks li{font-size:14px;color:rgba(255,255,255,0.85);padding-inline-start:20px;position:relative;line-height:1.5;}
+body.lang-ar .tier-title-perks li{font-size:15px;}
+.tier-title-perks li::before{content:'';position:absolute;inset-inline-start:0;top:8px;width:8px;height:8px;border-radius:50%;background:var(--gold-btn);opacity:0.8;}
+.tier-title-cta{text-align:center;}
+.tier-title-price{font-size:13px;color:rgba(255,255,255,0.45);margin-top:12px;}
+.tiers-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.tier{background:#fff;border:1.5px solid var(--border);border-radius:18px;padding:28px 22px;display:flex;flex-direction:column;transition:transform 0.3s,box-shadow 0.3s,border-color 0.3s;}
+.tier:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--accent-l);}
+.tier-icon{width:46px;height:46px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;margin-bottom:16px;background:var(--bg2);border:1px solid var(--border);color:var(--primary);}
 .tier-name{font-size:20px;font-weight:800;color:var(--primary);margin-bottom:4px;}
 body.lang-ar .tier-name{font-size:21px;font-family:'Tajawal',sans-serif;}
-.tier.top .tier-name{color:#fff;}
 .tier-seats{font-size:12px;color:var(--muted);margin-bottom:20px;}
-.tier.top .tier-seats{color:rgba(255,255,255,0.55);}
 .tier-perks{list-style:none;flex:1;display:flex;flex-direction:column;gap:10px;}
-.tier-perks li{
-  font-size:13px;color:var(--muted);
-  padding-inline-start:20px;position:relative;line-height:1.5;
-}
+.tier-perks li{font-size:13px;color:var(--muted);padding-inline-start:20px;position:relative;line-height:1.5;}
 body.lang-ar .tier-perks li{font-size:14px;}
-.tier.top .tier-perks li{color:rgba(255,255,255,0.8);}
-.tier-perks li::before{
-  content:'';position:absolute;inset-inline-start:0;top:7px;
-  width:8px;height:8px;border-radius:50%;background:var(--gold-btn);opacity:0.8;
-}
-.tier.top .tier-perks li::before{background:#fff;opacity:0.6;}
-.tier-btn{
-  margin-top:22px;padding:12px 16px;border-radius:8px;
-  text-align:center;font-weight:700;font-size:13px;
-  text-decoration:none;transition:all 0.2s;display:block;
-}
+.tier-perks li::before{content:'';position:absolute;inset-inline-start:0;top:7px;width:8px;height:8px;border-radius:50%;background:var(--gold-btn);opacity:0.7;}
+.tier-btn{margin-top:22px;padding:12px 16px;border-radius:8px;text-align:center;font-weight:700;font-size:13px;text-decoration:none;transition:all 0.2s;display:block;}
 .tier-btn.b-primary{background:var(--gold-btn);color:var(--primary);}
 .tier-btn.b-primary:hover{background:#e8a90e;}
 .tier-btn.b-ghost{border:1.5px solid var(--border);color:var(--primary);}
 .tier-btn.b-ghost:hover{background:var(--bg2);}
-.tier.top .tier-btn.b-primary{background:var(--gold-btn);color:var(--primary);}
-
-/* BUDGET */
-.budget-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px;}
-.b-card{
-  background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:28px 24px;
-  transition:all 0.3s;
-}
-.b-card:hover{box-shadow:var(--shadow);}
-.b-card-icon{
-  width:46px;height:46px;border-radius:12px;
-  background:var(--bg2);border:1px solid var(--border);
-  display:flex;align-items:center;justify-content:center;color:var(--primary);margin-bottom:16px;
-}
-.b-card h3{font-size:17px;font-weight:700;color:var(--primary);margin-bottom:14px;}
-body.lang-ar .b-card h3{font-size:18px;}
-.b-card ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
-.b-card ul li{
-  font-size:14px;color:var(--muted);
-  padding-inline-start:16px;position:relative;line-height:1.55;
-}
-body.lang-ar .b-card ul li{font-size:15px;}
-.b-card ul li::before{content:'–';position:absolute;inset-inline-start:0;color:var(--accent);font-weight:700;}
 
 /* GALLERY */
-.gallery-sec{padding:80px 0;background:var(--bg2);}
+.gallery-sec{padding:80px 0;background:#fff;}
 .gallery-head{text-align:center;padding:0 60px;margin-bottom:40px;}
-.gallery-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  grid-template-rows:auto auto;
-  gap:12px;padding:0 60px;
-}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:auto auto;gap:12px;padding:0 60px;}
 .g-img{border-radius:14px;overflow:hidden;box-shadow:var(--shadow);}
 .g-img img{width:100%;height:220px;object-fit:cover;display:block;transition:transform 0.4s;}
 .g-img:hover img{transform:scale(1.06);}
@@ -467,73 +242,158 @@ body.lang-ar .b-card ul li{font-size:15px;}
 .lab-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
 .lab-photo{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);}
 .lab-photo img{width:100%;height:420px;object-fit:cover;display:block;}
-.lab-info-card{
-  background:var(--bg2);border:1.5px solid var(--border);
-  border-radius:16px;padding:28px;margin-top:24px;
-  display:flex;flex-direction:column;gap:16px;
-}
+.lab-info-card{background:var(--bg2);border:1.5px solid var(--border);border-radius:16px;padding:28px;margin-top:24px;display:flex;flex-direction:column;gap:16px;}
 .lab-row{display:flex;align-items:center;gap:14px;}
-.lab-row-icon{
-  width:40px;height:40px;border-radius:10px;
-  background:#fff;border:1px solid var(--border);
-  display:flex;align-items:center;justify-content:center;color:var(--primary);flex-shrink:0;
-}
+.lab-row-icon{width:40px;height:40px;border-radius:10px;background:#fff;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--primary);flex-shrink:0;}
 .lab-row-text{font-size:15px;color:var(--muted);}
 body.lang-ar .lab-row-text{font-size:16px;}
 .lab-row-text a{color:var(--primary);text-decoration:none;font-weight:600;transition:color 0.2s;}
 .lab-row-text a:hover{color:var(--accent);}
 
-/* PARTNERS */
-.partners-sec{background:var(--primary);padding:80px 60px;}
+/* PARTNERS — light background, natural logo colors */
+.partners-sec{background:#fff;padding:80px 60px;border-top:1px solid var(--border);}
 .partners-head{text-align:center;margin-bottom:52px;}
-.partners-head .sec-label{color:rgba(255,255,255,0.45);}
-.partners-head .sec-title{color:#fff;}
-.partners-row{
-  display:flex;justify-content:center;align-items:center;
-  gap:40px;flex-wrap:wrap;max-width:1000px;margin:0 auto;
-}
+.partners-head .sec-label{color:var(--gold);}
+.partners-head .sec-title{color:var(--primary);}
+.partners-hint{font-size:13px;color:var(--muted);margin-top:8px;}
+.partners-row{display:flex;justify-content:center;align-items:stretch;gap:24px;flex-wrap:wrap;max-width:900px;margin:0 auto;}
+.partner-wrap{position:relative;flex:1;min-width:180px;max-width:240px;}
 .partner{
-  display:flex;flex-direction:column;align-items:center;gap:12px;
-  flex:1;min-width:140px;max-width:200px;
-  background:rgba(255,255,255,0.06);
-  border:1px solid rgba(255,255,255,0.1);
-  border-radius:16px;padding:28px 20px;
-  transition:all 0.3s;
+  display:flex;flex-direction:column;align-items:center;gap:16px;
+  background:#fff;border:1.5px solid var(--border);
+  border-radius:18px;padding:34px 24px;height:100%;
+  transition:all 0.3s;cursor:default;
 }
-.partner:hover{background:rgba(255,255,255,0.12);transform:translateY(-4px);}
-.p-logo{height:56px;max-width:140px;object-fit:contain;filter:brightness(0) invert(1);opacity:0.85;transition:opacity 0.2s;}
-.partner:hover .p-logo{opacity:1;}
-.p-role{font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:rgba(255,255,255,0.5);font-weight:600;text-align:center;line-height:1.4;}
-body.lang-ar .p-role{letter-spacing:0;font-size:12px;}
+.partner:hover{box-shadow:var(--shadow-lg);transform:translateY(-5px);border-color:var(--accent-l);}
+.p-logo{height:96px;max-width:180px;object-fit:contain;transition:transform 0.3s,filter 0.3s;}
+.partner:hover .p-logo{transform:scale(1.05);}
+.p-name{font-size:14px;font-weight:700;color:var(--primary);text-align:center;}
+.partner-tooltip{
+  position:absolute;bottom:calc(100% + 12px);left:50%;
+  transform:translateX(-50%) translateY(6px);
+  background:rgba(15,5,30,0.96);backdrop-filter:blur(12px);
+  color:#fff;font-size:13px;line-height:1.6;
+  padding:14px 18px;border-radius:12px;width:240px;text-align:center;
+  border:1px solid rgba(255,255,255,0.1);
+  opacity:0;pointer-events:none;
+  transition:opacity 0.25s,transform 0.25s;
+  z-index:20;
+}
+body.lang-ar .partner-tooltip{font-family:'Tajawal',sans-serif;font-size:14px;}
+.partner-tooltip::after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top-color:rgba(15,5,30,0.96);}
+.partner-wrap:hover .partner-tooltip{opacity:1;transform:translateX(-50%) translateY(0);}
 
 /* CTA */
-.cta-sec{
-  background:linear-gradient(145deg,var(--bg2) 0%,var(--bg3) 100%);
-  text-align:center;padding:110px 60px;
-  border-top:1px solid var(--border);
-}
+.cta-sec{background:#fff;text-align:center;padding:110px 60px;border-top:1px solid var(--border);position:relative;overflow:hidden;}
+.cta-sec::before{content:'';position:absolute;top:-150px;left:50%;transform:translateX(-50%);width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(141,105,172,0.1) 0%,transparent 65%);pointer-events:none;}
+.cta-sec::after{content:'';position:absolute;bottom:-100px;inset-inline-start:-100px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(212,168,67,0.07) 0%,transparent 65%);pointer-events:none;}
 .cta-sec .sec-title{max-width:600px;margin:0 auto 16px;}
 .cta-sec .sec-body{max-width:540px;margin:0 auto 36px;text-align:center;}
 .contact-row{display:flex;justify-content:center;gap:28px;margin-top:36px;flex-wrap:wrap;}
 .c-item{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:16px;font-weight:500;}
-body.lang-ar .c-item{font-size:17px;}
-.c-icon{
-  width:44px;height:44px;border-radius:50%;background:#fff;
-  border:1.5px solid var(--border);
-  display:flex;align-items:center;justify-content:center;color:var(--primary);flex-shrink:0;
-  box-shadow:var(--shadow);
-}
+.c-icon{width:44px;height:44px;border-radius:50%;background:#fff;border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--primary);flex-shrink:0;box-shadow:var(--shadow);}
 
 /* FOOTER */
-footer{
-  background:var(--primary);padding:32px 60px;
-  display:flex;justify-content:space-between;align-items:center;
-}
+footer{background:var(--primary);padding:32px 60px;display:flex;justify-content:space-between;align-items:center;}
 .f-logo{height:34px;object-fit:contain;filter:brightness(0) invert(1);opacity:0.75;}
 .f-text{font-size:13px;color:rgba(255,255,255,0.4);}
 .f-links{display:flex;gap:22px;}
 .f-links a{color:rgba(255,255,255,0.4);text-decoration:none;font-size:13px;transition:color 0.2s;}
 .f-links a:hover{color:rgba(255,255,255,0.9);}
+
+/* PURPLE ORBS & SECTION GLOW */
+.sec{position:relative;overflow:hidden;}
+.sec::after{content:'';position:absolute;top:-120px;inset-inline-end:-120px;width:480px;height:480px;border-radius:50%;
+  background:radial-gradient(circle,rgba(141,105,172,0.07) 0%,transparent 70%);pointer-events:none;z-index:0;}
+.sec.alt::after{inset-inline-end:auto;inset-inline-start:-80px;top:60px;
+  background:radial-gradient(circle,rgba(44,5,79,0.06) 0%,transparent 70%);}
+.sec>*{position:relative;z-index:1;}
+
+/* ENHANCED CARD GLOW HOVERS */
+.why-point:hover{
+  border-color:var(--accent);
+  box-shadow:0 0 0 1px rgba(141,105,172,0.25),0 12px 40px rgba(141,105,172,0.18);
+  transform:translateX(-3px);
+}
+body.lang-en .why-point:hover{transform:translateX(3px);}
+.tier:hover{
+  transform:translateY(-8px);
+  border-color:var(--accent);
+  box-shadow:0 0 0 2px rgba(141,105,172,0.2),0 20px 60px rgba(44,5,79,0.16);
+}
+.help-acc-item:hover:not(.open){border-color:var(--accent-l);}
+.help-acc-item.open{
+  border-color:var(--accent);
+  box-shadow:0 0 0 1px rgba(141,105,172,0.2),0 8px 32px rgba(141,105,172,0.12);
+}
+.g-img:hover{box-shadow:0 0 0 2px rgba(141,105,172,0.3),0 12px 40px rgba(44,5,79,0.14);}
+.partner:hover{
+  box-shadow:0 0 0 2px rgba(141,105,172,0.25),0 16px 48px rgba(44,5,79,0.14);
+  transform:translateY(-6px);
+}
+
+/* STAT GLOW */
+.stat{position:relative;}
+.stat-n{
+  background:linear-gradient(135deg,var(--primary) 0%,var(--primary-mid) 50%,var(--accent) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.stat:hover .stat-n{
+  filter:drop-shadow(0 0 12px rgba(141,105,172,0.5));
+}
+
+/* HERO SECTION ORBS */
+.hero{background:#fff;position:relative;}
+.hero::before{content:'';position:absolute;top:-120px;inset-inline-end:-120px;width:600px;height:600px;border-radius:50%;
+  background:radial-gradient(circle,rgba(141,105,172,0.1) 0%,transparent 65%);pointer-events:none;}
+.hero::after{content:'';position:absolute;bottom:-80px;inset-inline-start:-60px;width:400px;height:400px;border-radius:50%;
+  background:radial-gradient(circle,rgba(212,168,67,0.06) 0%,transparent 65%);pointer-events:none;}
+
+/* BUTTON GLOW */
+.btn-primary{position:relative;overflow:hidden;}
+.btn-primary::after{content:'';position:absolute;top:50%;left:50%;width:0;height:0;border-radius:50%;
+  background:rgba(255,255,255,0.15);transform:translate(-50%,-50%);transition:width 0.4s,height 0.4s;}
+.btn-primary:hover::after{width:300px;height:300px;}
+.btn-primary:hover{box-shadow:0 8px 32px rgba(44,5,79,0.35),0 0 0 1px rgba(141,105,172,0.3);}
+
+/* NAV GLOW ACCENT */
+nav{background:rgba(255,255,255,0.96);}
+.nav-links a:hover{color:var(--primary);text-shadow:0 0 20px rgba(141,105,172,0.4);}
+
+/* SECTION TITLE ACCENT LINE */
+.sec-title::after{content:'';display:block;width:48px;height:3px;margin-top:10px;
+  background:linear-gradient(to right,var(--accent),var(--accent-l));
+  border-radius:2px;}
+.sponsor-head .sec-title::after,.help-intro .sec-title::after{margin-left:auto;margin-right:auto;}
+body.lang-ar .sec-title::after{margin-right:0;margin-left:auto;}
+body.lang-en .sec-title::after{margin-left:0;margin-right:auto;}
+.sponsor-head .sec-title::after{margin-left:auto;margin-right:auto;}
+
+/* FLOATING PARTICLE DOTS — decorative */
+@keyframes floatOrb{
+  0%,100%{transform:translateY(0) scale(1);}
+  50%{transform:translateY(-18px) scale(1.05);}
+}
+.hero-photo{animation:floatOrb 6s ease-in-out infinite;}
+
+/* TIMELINE DOT PULSE */
+@keyframes nowPulse{
+  0%,100%{box-shadow:0 0 0 4px rgba(212,168,67,0.18),0 0 16px rgba(212,168,67,0.25);}
+  50%{box-shadow:0 0 0 10px rgba(212,168,67,0.08),0 0 28px rgba(212,168,67,0.4);}
+}
+.tl-h-item.now .tl-h-dot{animation:nowPulse 2.4s ease-in-out infinite;}
+
+/* TIER TITLE HERO CARD glow */
+.tier-title-wrap{
+  background:linear-gradient(135deg,var(--primary) 0%,#3d0a72 60%,#1e0338 100%);
+  box-shadow:0 8px 60px rgba(44,5,79,0.35),inset 0 1px 0 rgba(255,255,255,0.07);
+  transition:transform 0.3s,box-shadow 0.3s;
+}
+.tier-title-wrap:hover{transform:translateY(-4px);box-shadow:0 16px 80px rgba(44,5,79,0.45),inset 0 1px 0 rgba(255,255,255,0.07);}
+
+/* PARTNER LOGO FLOAT */
+.p-logo{transition:transform 0.3s,filter 0.3s;}
+.partner:hover .p-logo{transform:scale(1.08);filter:drop-shadow(0 4px 16px rgba(141,105,172,0.35));}
 
 /* ANIMATIONS */
 .fu{opacity:0;transform:translateY(28px);transition:opacity 0.6s ease,transform 0.6s ease;}
@@ -544,16 +404,13 @@ footer{
 @media(max-width:1024px){
   .sec{padding:72px 40px;}
   .hero{padding:60px 40px;}
-  .hero-inner,.two-col,.comp-grid,.lab-grid{grid-template-columns:1fr;gap:44px;}
+  .hero-inner,.two-col,.lab-grid{grid-template-columns:1fr;gap:44px;}
   .hero-photo{display:none;}
-  .opp-grid{grid-template-columns:1fr 1fr;}
-  .tiers{grid-template-columns:1fr 1fr;}
+  .tiers-row{grid-template-columns:1fr 1fr;}
   .stats-bar{gap:36px;padding:28px 40px;}
-  .logo-bar{padding:12px 40px;gap:24px;}
-  .lb-logo{height:34px;}
-  .lb-logo.main{height:42px;}
-  .needs-intro{grid-template-columns:1fr;}
-  nav{padding:12px 40px;}
+  nav{padding:10px 40px;}
+  .tier-title-wrap{grid-template-columns:1fr;}
+  .help-acc-content{grid-template-columns:1fr;}
 }
 @media(max-width:768px){
   .sec{padding:56px 24px;}
@@ -562,16 +419,13 @@ footer{
   .g-img.featured{grid-column:span 2;}
   .nav-links{display:none;}
   .nav-links li:last-child{display:flex;}
-  .opp-grid{grid-template-columns:1fr;}
-  .tiers{grid-template-columns:1fr;}
-  .budget-grid{grid-template-columns:1fr;}
-  .needs-grid{grid-template-columns:1fr 1fr;}
-  .shell-callout{flex-direction:column;}
+  .tiers-row{grid-template-columns:1fr;}
   footer{flex-direction:column;gap:14px;text-align:center;}
   .f-links{justify-content:center;}
-  .tl-item{grid-template-columns:0 44px 1fr;}
-  .tl-left{display:none;}
   .video-sec{padding:56px 24px;}
+  .tl-h-track{min-width:860px;}
+  .partners-row{gap:16px;}
+  .partner-wrap{min-width:150px;}
 }
 </style>
 </head>
@@ -592,41 +446,36 @@ footer{
   <symbol id="ic-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></symbol>
   <symbol id="ic-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></symbol>
   <symbol id="ic-plane" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></symbol>
-  <symbol id="ic-package" viewBox="0 0 24 24"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></symbol>
   <symbol id="ic-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></symbol>
   <symbol id="ic-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="18" height="11" rx="2"/><path d="M22 11v3M6 11h6"/></symbol>
   <symbol id="ic-feather" viewBox="0 0 24 24"><path d="M20.24 12.24a6 6 0 00-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/></symbol>
-  <symbol id="ic-tool2" viewBox="0 0 24 24"><path d="M3 17l4-8 4 4 4-6 4 10"/><path d="M3 20h18"/></symbol>
-  <symbol id="ic-zap-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></symbol>
-  <symbol id="ic-chevron-down" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol>
   <symbol id="ic-beaker" viewBox="0 0 24 24"><path d="M9 3h6M9 3v8l-7 10a1 1 0 00.85 1.53h14.3A1 1 0 0024 21L17 11V3M3 15h18"/></symbol>
   <symbol id="ic-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></symbol>
+  <symbol id="ic-chevron-down" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol>
+  <symbol id="ic-zap" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+  <symbol id="ic-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></symbol>
 </svg>
 
 <body class="lang-ar" id="body">
 
-<!-- LOGO BAR -->
-<div class="logo-bar">
-  <img src="logos/ruwad_initiativd-removebg-preview.png" alt="Ruwad Syria" class="lb-logo">
-  <img src="logos/ecoshaheen-removebg-preview.png" alt="EcoShaheen" class="lb-logo main">
-  <img src="logos/damascusuni-removebg-preview.png" alt="Damascus University" class="lb-logo">
-  <img src="logos/college_of_engineering-removebg-preview.png" alt="College of Engineering" class="lb-logo">
-</div>
-
 <!-- NAV -->
 <nav id="nav">
-  <img src="logos/ecoshaheen-removebg-preview.png" alt="EcoShaheen" class="nav-logo" style="filter:none;">
+  <img src="logos/ecoshaheen-removebg-preview.png" alt="EcoShaheen" class="nav-logo">
   <ul class="nav-links">
-    <li><a href="#about"><span class="ar">عن الفريق</span><span class="en">About</span></a></li>
     <li><a href="#competition"><span class="ar">المسابقة</span><span class="en">Competition</span></a></li>
+    <li><a href="#why"><span class="ar">لماذا نحن</span><span class="en">Why Us</span></a></li>
     <li><a href="#timeline"><span class="ar">خارطة الطريق</span><span class="en">Timeline</span></a></li>
-    <li><a href="#needs"><span class="ar">ما نحتاجه</span><span class="en">What We Need</span></a></li>
+    <li><a href="#needs"><span class="ar">كيف تساعد</span><span class="en">How to Help</span></a></li>
     <li><a href="#sponsorship"><span class="ar">الرعاية</span><span class="en">Sponsorship</span></a></li>
     <li><a href="#contact" class="nav-cta"><span class="ar">كن شريكنا</span><span class="en">Partner With Us</span></a></li>
   </ul>
-  <button class="lang-toggle" onclick="toggleLang()">
-    <span class="ar">EN</span><span class="en">عر</span>
-  </button>
+  <div class="nav-end">
+    <img src="logos/ruwad_initiativd-removebg-preview.png" alt="Ruwad Syria" class="nav-partner-logo">
+    <img src="logos/damascusuni-removebg-preview.png" alt="Damascus University" class="nav-partner-logo">
+    <button class="lang-toggle" onclick="toggleLang()">
+      <span class="ar">EN</span><span class="en">عر</span>
+    </button>
+  </div>
 </nav>
 
 <!-- HERO -->
@@ -643,78 +492,183 @@ footer{
         <span class="en">Syria Takes Flight<br>at the <span class="gold-txt">World Stage</span></span>
       </h1>
       <p class="hero-sub fu d2">
-        <span class="ar">فريق DU إيكو شاهين — أول فريق سوري في تاريخ مسابقة شل البيئي العالمية. لحظة تاريخية لا تتكرر. وفرصة استراتيجية للعلامات التجارية التي تختار أن تكون جزءاً منها.</span>
+        <span class="ar">فريق DU إيكو شاهين — أول فريق سوري في تاريخ مسابقة شل البيئي العالمية. لحظة تاريخية لا تتكرر، وفرصة استراتيجية للعلامات التجارية التي تختار أن تكون جزءاً منها.</span>
         <span class="en">DU EcoShaheen — the first Syrian team ever to compete in the Shell Eco-Marathon. A once-in-a-generation moment and a strategic opportunity for brands that choose to be part of it.</span>
       </p>
       <div class="hero-btns fu d3">
         <a href="#sponsorship" class="btn-primary"><span class="ar">كن شريكنا</span><span class="en">Become a Partner</span></a>
-        <a href="#about" class="btn-outline"><span class="ar">قصتنا</span><span class="en">Our Story</span></a>
+        <a href="#competition" class="btn-outline"><span class="ar">اكتشف أكثر</span><span class="en">Learn More</span></a>
       </div>
     </div>
     <div class="hero-photo fu d2">
       <img src="shell%20eco%20marathon%20pics/1.jpg" alt="EcoShaheen Team" loading="lazy">
       <div class="hero-photo-badge">
-        <span class="ar">جامعة دمشق — كلية الهندسة</span>
-        <span class="en">Damascus University — College of Engineering</span>
+        <span class="ar">شل إيكو-ماراثون 2025</span>
+        <span class="en">Shell Eco-Marathon 2025</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- VIDEO SECTION -->
+<!-- VIDEO -->
 <section class="video-sec">
   <div class="container">
-    <span class="sec-label" style="color:rgba(255,255,255,0.5)">
-      <span class="ar">شاهد المسابقة</span><span class="en">Watch the Competition</span>
-    </span>
+    <span class="sec-label"><span class="ar">شاهد المسابقة</span><span class="en">Watch the Competition</span></span>
     <h2 class="sec-title fu d1" style="color:#fff;">
       <span class="ar">هذا هو المسرح الذي نتوجه إليه</span>
       <span class="en">This Is the Stage We're Heading To</span>
     </h2>
     <div class="video-wrap fu d2">
-      <iframe
-        src="https://www.youtube.com/embed/QS9aRnU014Y?start=36&rel=0&modestbranding=1"
+      <iframe src="https://www.youtube.com/embed/QS9aRnU014Y?start=36&rel=0&modestbranding=1"
         title="Shell Eco-Marathon"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen
-        loading="lazy">
-      </iframe>
+        allowfullscreen loading="lazy"></iframe>
     </div>
   </div>
 </section>
 
 <!-- STATS -->
 <div class="stats-bar">
-  <div class="stat fu"><div class="stat-n" data-target="1">#1</div><div class="stat-l"><span class="ar">فريق سوري على الإطلاق</span><span class="en">Syrian Team Ever</span></div></div>
-  <div class="stat fu d1"><div class="stat-n" data-target="12">12+</div><div class="stat-l"><span class="ar">مهندس في الفريق</span><span class="en">Engineers</span></div></div>
-  <div class="stat fu d2"><div class="stat-n">2027</div><div class="stat-l"><span class="ar">المسابقة — الدوحة</span><span class="en">Competition — Doha</span></div></div>
-  <div class="stat fu d3"><div class="stat-n" data-target="40">40+</div><div class="stat-l"><span class="ar">عاماً من تاريخ شل البيئي</span><span class="en">Years of SEM History</span></div></div>
+  <div class="stat fu"><div class="stat-n">#1</div><div class="stat-l"><span class="ar">فريق سوري على الإطلاق</span><span class="en">Syrian Team Ever</span></div></div>
+  <div class="stat fu d1"><div class="stat-n">12+</div><div class="stat-l"><span class="ar">مهندس في الفريق</span><span class="en">Engineers</span></div></div>
+  <div class="stat fu d2">
+    <div class="stat-n"><span class="ar">يناير 2027</span><span class="en" style="font-size:30px;">Jan '27</span></div>
+    <div class="stat-l"><span class="ar">السباق — الدوحة، قطر</span><span class="en">Race — Doha, Qatar</span></div>
+  </div>
+  <div class="stat fu d3"><div class="stat-n">40+</div><div class="stat-l"><span class="ar">عاماً من تاريخ المسابقة</span><span class="en">Years of SEM History</span></div></div>
   <div class="stat fu d4"><div class="stat-n"><span class="ar">ملايين</span><span class="en">Millions</span></div><div class="stat-l"><span class="ar">مشاهد حول العالم</span><span class="en">Global Viewers</span></div></div>
 </div>
 
-<!-- THE MOMENT -->
-<section class="sec" id="about">
+<!-- WHAT IS SHELL ECO-MARATHON -->
+<section class="sec" id="competition">
+<div class="container">
+  <div class="two-col">
+    <div class="comp-photos fu d1">
+      <div class="cp tall"><img src="shell%20eco%20marathon%20pics/3.jpg" alt="" loading="lazy"></div>
+      <div class="cp"><img src="shell%20eco%20marathon%20pics/4.jpg" alt="" loading="lazy"></div>
+      <div class="cp"><img src="shell%20eco%20marathon%20pics/5.jpg" alt="" loading="lazy"></div>
+    </div>
+    <div>
+      <img src="logos/shell_eco_marathon-removebg-preview.png" alt="Shell Eco-Marathon" class="shell-logo-big fu">
+      <span class="sec-label fu"><span class="ar">المسابقة</span><span class="en">The Competition</span></span>
+      <h2 class="sec-title fu d1">
+        <span class="ar">ما هو سباق شل البيئي؟</span>
+        <span class="en">What Is Shell Eco-Marathon?</span>
+      </h2>
+      <div class="fact-list fu d2">
+        <div class="fact">
+          <div class="fact-icon-wrap"><svg class="icon icon-lg"><use href="#ic-globe"/></svg></div>
+          <div>
+            <h4><span class="ar">مكانة عالمية لأكثر من 40 عاماً</span><span class="en">40+ Years of Global Prestige</span></h4>
+            <p><span class="ar">من أعرق المسابقات الهندسية الجامعية في العالم، تنظّمها شركة شل بمشاركة آلاف الفرق من عشرات الدول.</span><span class="en">One of the world's most prestigious university engineering competitions, organized by Shell with thousands of teams from dozens of countries.</span></p>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="fact-icon-wrap"><svg class="icon icon-lg"><use href="#ic-bolt"/></svg></div>
+          <div>
+            <h4><span class="ar">التحدي: الكفاءة القصوى</span><span class="en">The Challenge: Maximum Efficiency</span></h4>
+            <p><span class="ar">تتنافس فرق من نخبة جامعات العالم على تصميم وبناء مركبات تقطع أطول مسافة ممكنة بأقل قدر من الطاقة.</span><span class="en">Elite university teams design and build vehicles that travel the maximum distance on minimum energy — real engineering innovation at its finest.</span></p>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="fact-icon-wrap"><svg class="icon icon-lg"><use href="#ic-signal"/></svg></div>
+          <div>
+            <h4><span class="ar">تغطية إعلامية دولية</span><span class="en">Massive International Coverage</span></h4>
+            <p><span class="ar">يتابعها ملايين المهتمين بالطاقة والهندسة حول العالم — وشل ملتزمة بتغطية خاصة لفريقنا بوصفنا أول فريق سوري.</span><span class="en">Followed by millions globally. Shell has committed to dedicated coverage for our team as Syria's historic first.</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- SHELL PARTNERS MARQUEE -->
+<div class="marquee-sec">
+  <p class="marquee-label"><span class="ar">شركاء شل البيئي العالميون</span><span class="en">Shell Eco-Marathon Global Partners</span></p>
+  <div class="marquee-track-outer">
+    <div class="marquee-track">
+      <!-- set 1 -->
+      <img src="shell%20logos/Shell_logo.svg.png" alt="Shell" class="m-logo">
+      <img src="shell%20logos/Michelin-Logo-2017-present.jpg" alt="Michelin" class="m-logo">
+      <img src="shell%20logos/qatar-airways.jpeg.avif" alt="Qatar Airways" class="m-logo">
+      <img src="shell%20logos/ansys-shell-eco-marathon-partner.png.avif" alt="ANSYS" class="m-logo">
+      <img src="shell%20logos/team-penske.png.avif" alt="Team Penske" class="m-logo">
+      <img src="shell%20logos/shell-eco-marathon-2023-partner-swri.jpeg" alt="SwRI" class="m-logo">
+      <img src="shell%20logos/shell-eco-marathon-2023-partner-schmid-electronik.jpeg.avif" alt="Schmid Electronik" class="m-logo">
+      <img src="shell%20logos/qatar-auto-museum-logo.png.jpeg" alt="Qatar Auto Museum" class="m-logo">
+      <img src="shell%20logos/havas.jpeg.avif" alt="Havas" class="m-logo">
+      <img src="shell%20logos/ims-wwf-rgb.jpeg.avif" alt="IMS" class="m-logo">
+      <!-- set 2 -->
+      <img src="shell%20logos/Shell_logo.svg.png" alt="Shell" class="m-logo">
+      <img src="shell%20logos/Michelin-Logo-2017-present.jpg" alt="Michelin" class="m-logo">
+      <img src="shell%20logos/qatar-airways.jpeg.avif" alt="Qatar Airways" class="m-logo">
+      <img src="shell%20logos/ansys-shell-eco-marathon-partner.png.avif" alt="ANSYS" class="m-logo">
+      <img src="shell%20logos/team-penske.png.avif" alt="Team Penske" class="m-logo">
+      <img src="shell%20logos/shell-eco-marathon-2023-partner-swri.jpeg" alt="SwRI" class="m-logo">
+      <img src="shell%20logos/shell-eco-marathon-2023-partner-schmid-electronik.jpeg.avif" alt="Schmid Electronik" class="m-logo">
+      <img src="shell%20logos/qatar-auto-museum-logo.png.jpeg" alt="Qatar Auto Museum" class="m-logo">
+      <img src="shell%20logos/havas.jpeg.avif" alt="Havas" class="m-logo">
+      <img src="shell%20logos/ims-wwf-rgb.jpeg.avif" alt="IMS" class="m-logo">
+      <!-- set 3 — triple for seamless -33.33% loop -->
+      <img src="shell%20logos/Shell_logo.svg.png" alt="Shell" class="m-logo">
+      <img src="shell%20logos/Michelin-Logo-2017-present.jpg" alt="Michelin" class="m-logo">
+      <img src="shell%20logos/qatar-airways.jpeg.avif" alt="Qatar Airways" class="m-logo">
+      <img src="shell%20logos/ansys-shell-eco-marathon-partner.png.avif" alt="ANSYS" class="m-logo">
+      <img src="shell%20logos/team-penske.png.avif" alt="Team Penske" class="m-logo">
+      <img src="shell%20logos/shell-eco-marathon-2023-partner-swri.jpeg" alt="SwRI" class="m-logo">
+      <img src="shell%20logos/shell-eco-marathon-2023-partner-schmid-electronik.jpeg.avif" alt="Schmid Electronik" class="m-logo">
+      <img src="shell%20logos/qatar-auto-museum-logo.png.jpeg" alt="Qatar Auto Museum" class="m-logo">
+      <img src="shell%20logos/havas.jpeg.avif" alt="Havas" class="m-logo">
+      <img src="shell%20logos/ims-wwf-rgb.jpeg.avif" alt="IMS" class="m-logo">
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- WHY SUPPORT US -->
+<section class="sec alt" id="why">
 <div class="container">
   <div class="two-col">
     <div class="img-wrap fu">
       <img src="shell%20eco%20marathon%20pics/2.jpg" alt="Team" loading="lazy">
     </div>
     <div>
-      <span class="sec-label fu"><span class="ar">اللحظة</span><span class="en">The Moment</span></span>
+      <span class="sec-label fu"><span class="ar">لماذا تدعمنا؟</span><span class="en">Why Support Us?</span></span>
       <h2 class="sec-title fu d1">
-        <span class="ar">أول مرة.<br>في التاريخ.</span>
-        <span class="en">A Historic First.<br>Ever.</span>
+        <span class="ar">مستقبل الطاقة<br>يُبنى هنا</span>
+        <span class="en">The Future of Energy<br>Is Built Here</span>
       </h2>
-      <p class="sec-body fu d2">
-        <span class="ar">للمرة الأولى في تاريخ سوريا، يقف فريق من المهندسين السوريين على المسرح الدولي في مسابقة شل البيئي. فريق إيكو شاهين لا يحمل سيارة فقط إلى الدوحة — يحمل اسم وطن يعود إلى الساحة، ليثبت أن الإبداع الهندسي السوري لم يتوقف.</span>
-        <span class="en">For the first time in Syria's history, a team of Syrian engineers stands on the world stage at the Shell Eco-Marathon. EcoShaheen carries more than a car to Doha — it carries the name of a nation returning to the arena, proving that Syrian engineering creativity never stopped.</span>
-      </p>
-      <div class="shahin-box fu d3">
-        <div class="arabic-word">الشاهين</div>
-        <p>
-          <span class="ar">صقرٌ يجمع بين القوة التي لا تنكسر والسرعة الخاطفة. يندفع بثبات رغم العواصف، ويصيب هدفه بدقة حاسمة. رمزٌ للصمود، والسيطرة، والتفوق تحت الضغط.</span>
-          <span class="en"><strong>Shahin</strong> (Arabic): a falcon of unbreakable strength and explosive speed. Holds its course against adversity, strikes with precision. A symbol of <em>resilience, control, and dominance under pressure.</em></span>
-        </p>
+      <div class="why-points fu d2">
+        <div class="why-point">
+          <div class="why-icon"><svg class="icon icon-lg"><use href="#ic-zap"/></svg></div>
+          <div>
+            <h4><span class="ar">كفاءة الطاقة هي الأولوية الاستراتيجية القادمة</span><span class="en">Energy Efficiency Is the Next Strategic Priority</span></h4>
+            <p><span class="ar">شركات عالمية كأنسيس وميشلان وقطر للطيران ترعى هذه المسابقة لأنها منصة الابتكار الهندسي الحقيقي في مجال الطاقة. الاستدامة ليست شعاراً — هي استثمار استراتيجي.</span><span class="en">Global companies like ANSYS, Michelin, and Qatar Airways sponsor this competition because it's the real engineering innovation platform for energy. Sustainability isn't a slogan — it's a strategic investment.</span></p>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-icon"><svg class="icon icon-lg"><use href="#ic-signal"/></svg></div>
+          <div>
+            <h4><span class="ar">شل تضمن لشريكنا أضواءً استثنائية</span><span class="en">Shell Guarantees Exceptional Spotlight for Our Partners</span></h4>
+            <p><span class="ar">أبدت شل اهتماماً خاصاً بتقديم تغطية مميزة لفريق إيكو شاهين بوصفه أول فريق سوري في تاريخ المسابقة. شعارك يصل إلى ملايين المهتمين بالطاقة والهندسة حول العالم.</span><span class="en">Shell has expressed specific interest in dedicated media coverage for EcoShaheen as Syria's first-ever team. Your logo reaches millions globally interested in energy, engineering, and sustainability.</span></p>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-icon"><svg class="icon icon-lg"><use href="#ic-award"/></svg></div>
+          <div>
+            <h4><span class="ar">قصة سوريا تُروى للعالم</span><span class="en">Syria's Story Told to the World</span></h4>
+            <p><span class="ar">أول فريق سوري في التاريخ على المسرح الدولي — قصة يتابعها الإعلام الدولي وتلامس ملايين البشر. علامتك التجارية ستكون جزءاً من هذه الرواية إلى الأبد.</span><span class="en">Syria's historic first on the world stage — a story international media will follow and millions will feel. Your brand becomes permanently part of this narrative.</span></p>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-icon"><svg class="icon icon-lg"><use href="#ic-trending"/></svg></div>
+          <div>
+            <h4><span class="ar">ميزة الرائد الأول — لا تعوَّض</span><span class="en">First-Mover Advantage — Irreplaceable</span></h4>
+            <p><span class="ar">الراعي الأول يُكتب اسمه في تاريخ الهندسة السورية. هذا هو الفصل الأول من برنامج وطني أكبر — والفرصة لن تتكرر.</span><span class="en">The first sponsor is written into Syrian engineering history permanently. This is Chapter One of a larger national program — this opportunity won't come again.</span></p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -723,57 +677,7 @@ footer{
 
 <div class="divider"></div>
 
-<!-- COMPETITION -->
-<section class="sec alt" id="competition">
-<div class="container">
-  <span class="sec-label fu"><span class="ar">المسابقة</span><span class="en">The Competition</span></span>
-  <h2 class="sec-title fu d1">
-    <span class="ar">ما هو سباق شل البيئي؟</span>
-    <span class="en">What Is Shell Eco-Marathon?</span>
-  </h2>
-  <div class="comp-grid" style="margin-top:48px;">
-    <div class="fact-list fu d1">
-      <div class="shell-logo-row">
-        <img src="logos/shell_eco_marathon-removebg-preview.png" alt="Shell Eco-Marathon" class="shell-comp-logo">
-        <div>
-          <div style="font-size:14px;font-weight:700;color:var(--primary);"><span class="ar">شل إيكو-ماراثون</span><span class="en">Shell Eco-Marathon</span></div>
-          <div style="font-size:13px;color:var(--muted);"><span class="ar">منذ أكثر من 40 عاماً</span><span class="en">Running for over 40 years</span></div>
-        </div>
-      </div>
-      <div class="fact">
-        <div class="fact-icon-wrap"><svg class="icon icon-lg"><use href="#ic-globe"/></svg></div>
-        <div>
-          <h4><span class="ar">مكانة عالمية</span><span class="en">Global Prestige</span></h4>
-          <p><span class="ar">إحدى أعرق المسابقات الهندسية الجامعية، تنظّمها شركة شل — إحدى أكبر شركات الطاقة في العالم.</span><span class="en">One of the oldest university engineering competitions, organized by Shell — a global energy leader with over 40 years of history.</span></p>
-        </div>
-      </div>
-      <div class="fact">
-        <div class="fact-icon-wrap"><svg class="icon icon-lg"><use href="#ic-bolt"/></svg></div>
-        <div>
-          <h4><span class="ar">التحدي</span><span class="en">The Challenge</span></h4>
-          <p><span class="ar">تتنافس فرق من نخبة جامعات العالم على تصميم وبناء مركبات تقطع أطول مسافة ممكنة بأقل استهلاك للطاقة.</span><span class="en">Elite university teams compete to design and build vehicles traveling the maximum distance with minimum energy consumption.</span></p>
-        </div>
-      </div>
-      <div class="fact">
-        <div class="fact-icon-wrap"><svg class="icon icon-lg"><use href="#ic-signal"/></svg></div>
-        <div>
-          <h4><span class="ar">تغطية إعلامية ضخمة</span><span class="en">Massive Media Coverage</span></h4>
-          <p><span class="ar">يتابعها ملايين المهتمين بالطاقة والهندسة حول العالم — وشل ملتزمة بتغطية خاصة لفريقنا بوصفنا أول فريق سوري.</span><span class="en">Followed by millions globally. Shell has specifically committed to dedicated coverage for our team as Syria's historic first.</span></p>
-        </div>
-      </div>
-    </div>
-    <div class="comp-photos fu d2">
-      <div class="cp tall"><img src="shell%20eco%20marathon%20pics/3.jpg" alt="" loading="lazy"></div>
-      <div class="cp"><img src="shell%20eco%20marathon%20pics/4.jpg" alt="" loading="lazy"></div>
-      <div class="cp"><img src="shell%20eco%20marathon%20pics/5.jpg" alt="" loading="lazy"></div>
-    </div>
-  </div>
-</div>
-</section>
-
-<div class="divider"></div>
-
-<!-- TIMELINE -->
+<!-- HORIZONTAL TIMELINE — fixed alignment -->
 <section class="sec" id="timeline">
 <div class="container">
   <div style="text-align:center;max-width:560px;margin:0 auto;">
@@ -783,63 +687,64 @@ footer{
       <span class="en">From Today to Doha 2027</span>
     </h2>
     <p class="sec-body fu d2" style="text-align:center;">
-      <span class="ar">رحلة مدروسة ومنظّمة من الفكرة إلى خط النهاية.</span>
+      <span class="ar">رحلة مدروسة ومنظَّمة من الفكرة إلى خط النهاية.</span>
       <span class="en">A structured journey from concept to the finish line.</span>
     </p>
   </div>
-  <div class="tl-outer fu d2">
-    <div class="tl-spine"></div>
-    <div class="tl-items">
+  <div class="tl-h-outer fu d3" dir="ltr">
+    <div class="tl-h-track">
+      <div class="tl-h-line"></div>
 
-      <div class="tl-item now">
-        <div class="tl-left">
-          <div class="now-badge"><span class="ar">الآن</span><span class="en">NOW</span></div>
-          <div class="tl-date"><span class="ar">مايو 2025</span><span class="en">May 2025</span></div>
-          <div class="tl-h"><span class="ar">مرحلة التصميم والبحث</span><span class="en">Design & R&D Phase</span></div>
-          <div class="tl-p"><span class="ar">اكتمل التصميم الهندسي الكامل، نمذجة CAD، وتحليل ديناميكا الهواء. جميع القرارات الهندسية منجزة.</span><span class="en">Full engineering design, CAD modeling, and aerodynamic analysis complete. All engineering decisions finalized.</span></div>
+      <div class="tl-h-item now">
+        <div class="tl-h-top">
+          <div class="tl-h-now-badge">NOW</div>
         </div>
-        <div class="tl-dot-col"><div class="tl-dot"></div></div>
-        <div class="tl-right" style="visibility:hidden;"></div>
-      </div>
-
-      <div class="tl-item future">
-        <div class="tl-left" style="visibility:hidden;"></div>
-        <div class="tl-dot-col"><div class="tl-dot"></div></div>
-        <div class="tl-right">
-          <div class="tl-date"><span class="ar">يونيو — سبتمبر 2025</span><span class="en">Jun — Sep 2025</span></div>
-          <div class="tl-h"><span class="ar">مرحلة التصنيع والبناء</span><span class="en">Manufacturing & Build</span></div>
-          <div class="tl-p"><span class="ar">بناء المركبة: الهيكل، المحرك، منظومة البطارية، التجميع النهائي في مختبر EvoTech.</span><span class="en">Full vehicle construction: chassis, motor, battery system, and assembly at EvoTech lab.</span></div>
+        <div class="tl-h-dot"></div>
+        <div class="tl-h-content">
+          <div class="tl-h-date">May 2025</div>
+          <div class="tl-h-h"><span class="ar">التصميم والبحث</span><span class="en">Design & R&D</span></div>
+          <div class="tl-h-p"><span class="ar">تصميم CAD كامل وتحليل هوائي منجز</span><span class="en">Full CAD design & aerodynamic analysis complete</span></div>
         </div>
       </div>
 
-      <div class="tl-item future">
-        <div class="tl-left">
-          <div class="tl-date"><span class="ar">أكتوبر 2025</span><span class="en">October 2025</span></div>
-          <div class="tl-h"><span class="ar">التسجيل التقني</span><span class="en">Technical Registration</span></div>
-          <div class="tl-p"><span class="ar">المركبة جاهزة وتستوفي المعايير الدولية. تقديم الملفات التقنية لهيئة شل البيئي.</span><span class="en">Vehicle complete and meeting competition standards. Technical files submitted to Shell Eco-Marathon authority.</span></div>
-        </div>
-        <div class="tl-dot-col"><div class="tl-dot"></div></div>
-        <div class="tl-right" style="visibility:hidden;"></div>
-      </div>
-
-      <div class="tl-item future">
-        <div class="tl-left" style="visibility:hidden;"></div>
-        <div class="tl-dot-col"><div class="tl-dot"></div></div>
-        <div class="tl-right">
-          <div class="tl-date"><span class="ar">ديسمبر 2025</span><span class="en">December 2025</span></div>
-          <div class="tl-h"><span class="ar">اللوجستيات والشحن</span><span class="en">Logistics & Shipping</span></div>
-          <div class="tl-p"><span class="ar">حجز تذاكر الفريق (18 عضواً)، التأشيرات، شحن المركبة إلى الدوحة جواً أو بحراً.</span><span class="en">Team travel booked (18 members), visas secured, vehicle shipped to Doha by air or sea.</span></div>
+      <div class="tl-h-item future">
+        <div class="tl-h-top"></div>
+        <div class="tl-h-dot"></div>
+        <div class="tl-h-content">
+          <div class="tl-h-date">Jun — Sep 2025</div>
+          <div class="tl-h-h"><span class="ar">التصنيع والبناء</span><span class="en">Manufacturing & Build</span></div>
+          <div class="tl-h-p"><span class="ar">بناء الهيكل والمحرك والبطارية في مختبر EvoTech</span><span class="en">Chassis, motor & battery build at EvoTech lab</span></div>
         </div>
       </div>
 
-      <div class="tl-item future">
-        <div class="tl-left">
-          <div class="tl-date"><span class="ar">يناير 2027</span><span class="en">January 2027</span></div>
-          <div class="tl-h"><span class="ar">سباق شل البيئي — الدوحة</span><span class="en">Shell Eco-Marathon — Doha</span></div>
-          <div class="tl-p"><span class="ar">سوريا تتنافس رسمياً في المسابقة الهندسية الأعرق عالمياً. التاريخ يُكتب.</span><span class="en">Syria officially competes at the world's most prestigious engineering competition. History is written.</span></div>
+      <div class="tl-h-item future">
+        <div class="tl-h-top"></div>
+        <div class="tl-h-dot"></div>
+        <div class="tl-h-content">
+          <div class="tl-h-date">Oct 2025</div>
+          <div class="tl-h-h"><span class="ar">التسجيل التقني</span><span class="en">Technical Registration</span></div>
+          <div class="tl-h-p"><span class="ar">المركبة جاهزة وتستوفي المعايير الدولية</span><span class="en">Vehicle complete & meeting international standards</span></div>
         </div>
-        <div class="tl-dot-col"><div class="tl-dot"></div></div>
-        <div class="tl-right" style="visibility:hidden;"></div>
+      </div>
+
+      <div class="tl-h-item future">
+        <div class="tl-h-top"></div>
+        <div class="tl-h-dot"></div>
+        <div class="tl-h-content">
+          <div class="tl-h-date">Dec 2025</div>
+          <div class="tl-h-h"><span class="ar">اللوجستيات والشحن</span><span class="en">Logistics & Shipping</span></div>
+          <div class="tl-h-p"><span class="ar">حجز الفريق (18 عضواً) وشحن المركبة إلى الدوحة</span><span class="en">Team booked (18 members), vehicle shipped to Doha</span></div>
+        </div>
+      </div>
+
+      <div class="tl-h-item future">
+        <div class="tl-h-top"></div>
+        <div class="tl-h-dot"></div>
+        <div class="tl-h-content">
+          <div class="tl-h-date">Jan 2027</div>
+          <div class="tl-h-h"><span class="ar">سباق شل — الدوحة</span><span class="en">Shell Eco-Marathon — Doha</span></div>
+          <div class="tl-h-p"><span class="ar">سوريا تتنافس رسمياً. التاريخ يُكتب.</span><span class="en">Syria competes officially. History is written.</span></div>
+        </div>
       </div>
 
     </div>
@@ -849,223 +754,86 @@ footer{
 
 <div class="divider"></div>
 
-<!-- WHAT WE NEED -->
+<!-- HOW CAN YOU HELP — accordion -->
 <section class="sec alt" id="needs">
 <div class="container">
-  <div class="needs-intro">
-    <div>
-      <span class="sec-label fu"><span class="ar">ما نحتاجه</span><span class="en">What We Need</span></span>
-      <h2 class="sec-title fu d1">
-        <span class="ar">المواد والموارد<br>اللازمة للبناء</span>
-        <span class="en">Materials & Resources<br>Needed to Build</span>
-      </h2>
-      <p class="sec-body fu d2">
-        <span class="ar">كل عنصر مطلوب ينبع من قرار هندسي دقيق — تخفيض الوزن، تعظيم الكفاءة، ضمان السلامة. يمكن للشركاء المساهمة بالمواد مباشرةً كدعم عيني.</span>
-        <span class="en">Every required component stems from a precise engineering decision — reducing weight, maximizing efficiency, ensuring safety. Partners can contribute materials directly as in-kind support.</span>
-      </p>
-    </div>
-    <div class="needs-grid fu d2">
-      <div class="need-summary" onclick="openAcc('structure')">
-        <div class="need-summary-icon"><svg class="icon"><use href="#ic-feather"/></svg></div>
-        <h4><span class="ar">الهيكل والجسم</span><span class="en">Structure & Body</span></h4>
-        <p><span class="ar">ألمنيوم، كربون، فايبرغلاس</span><span class="en">Aluminum, carbon, fiberglass</span></p>
-      </div>
-      <div class="need-summary" onclick="openAcc('drivetrain')">
-        <div class="need-summary-icon"><svg class="icon"><use href="#ic-settings"/></svg></div>
-        <h4><span class="ar">نظام الدفع</span><span class="en">Drivetrain</span></h4>
-        <p><span class="ar">محرك BLDC، وحدة تحكم</span><span class="en">BLDC motor, controller</span></p>
-      </div>
-      <div class="need-summary" onclick="openAcc('energy')">
-        <div class="need-summary-icon"><svg class="icon"><use href="#ic-battery"/></svg></div>
-        <h4><span class="ar">منظومة الطاقة</span><span class="en">Energy System</span></h4>
-        <p><span class="ar">بطارية ليثيوم 48V، BMS</span><span class="en">48V Lithium battery, BMS</span></p>
-      </div>
-      <div class="need-summary" onclick="openAcc('wheels')">
-        <div class="need-summary-icon"><svg class="icon"><use href="#ic-zap-circle"/></svg></div>
-        <h4><span class="ar">العجلات والإطارات</span><span class="en">Wheels & Tyres</span></h4>
-        <p><span class="ar">إطارات ميشلان، محاور</span><span class="en">Michelin tyres, hubs</span></p>
-      </div>
-      <div class="need-summary" onclick="openAcc('electronics')">
-        <div class="need-summary-icon"><svg class="icon"><use href="#ic-cpu"/></svg></div>
-        <h4><span class="ar">الإلكترونيات</span><span class="en">Electronics</span></h4>
-        <p><span class="ar">حساسات، DAQ، تحكم</span><span class="en">Sensors, DAQ, controls</span></p>
-      </div>
-      <div class="need-summary" onclick="openAcc('manufacturing')">
-        <div class="need-summary-icon"><svg class="icon"><use href="#ic-wrench"/></svg></div>
-        <h4><span class="ar">التصنيع</span><span class="en">Manufacturing</span></h4>
-        <p><span class="ar">CNC، طباعة 3D، أدوات</span><span class="en">CNC, 3D printing, tools</span></p>
-      </div>
-    </div>
+  <div class="help-intro fu">
+    <span class="sec-label"><span class="ar">كيف يمكنك المساعدة؟</span><span class="en">How Can You Help?</span></span>
+    <h2 class="sec-title">
+      <span class="ar">ما نحتاجه لإتمام البناء</span>
+      <span class="en">What We Need to Complete the Build</span>
+    </h2>
+    <p class="sec-body" style="margin-top:14px;">
+      <span class="ar">كل عنصر مطلوب ينبع من قرار هندسي دقيق. يمكن للشركاء المساهمة بالمواد مباشرةً كدعم عيني معادل للرعاية النقدية.</span>
+      <span class="en">Every component stems from a precise engineering decision. Partners can contribute materials directly as in-kind support equivalent to monetary sponsorship.</span>
+    </p>
   </div>
 
-  <div class="acc-wrap">
+  <div class="help-acc fu d1">
 
-    <div class="acc-item" id="acc-structure">
-      <button class="acc-header" onclick="toggleAcc('structure')">
-        <div class="need-summary-icon" style="width:40px;height:40px;"><svg class="icon"><use href="#ic-feather"/></svg></div>
-        <div class="acc-title-wrap">
-          <div class="acc-title"><span class="ar">الهيكل والجسم الهوائي</span><span class="en">Chassis & Aerodynamic Body</span></div>
-          <div class="acc-sub"><span class="ar">المكونات الهيكلية والإطار الهوائي</span><span class="en">Structural components and aerodynamic fairing</span></div>
+    <div class="help-acc-item" id="hacc-infra">
+      <button class="help-acc-header" onclick="toggleHelp('infra')">
+        <div class="help-acc-icon"><svg class="icon icon-lg"><use href="#ic-beaker"/></svg></div>
+        <div class="help-acc-title-wrap">
+          <div class="help-acc-title"><span class="ar">البنية التحتية</span><span class="en">Infrastructure</span></div>
+          <div class="help-acc-sub"><span class="ar">المعدات والأدوات اللازمة لعملية البناء في مختبر EvoTech</span><span class="en">Equipment and tools needed for the build at EvoTech lab</span></div>
         </div>
-        <svg class="acc-chevron icon"><use href="#ic-chevron-down"/></svg>
+        <svg class="help-acc-chevron icon"><use href="#ic-chevron-down"/></svg>
       </button>
-      <div class="acc-body">
-        <div class="acc-content">
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">سبيكة الألمنيوم 6061-T6</span><span class="en">Aluminum Alloy 6061-T6</span></strong><span class="ar">للإطار الهيكلي الرئيسي — متانة عالية مع وزن أقل</span><span class="en">For the main structural frame — high strength with low weight</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">ألياف الكربون</span><span class="en">Carbon Fiber Sheets</span></strong><span class="ar">لألواح الهيكل الخارجي — خفيف وصلب للغاية</span><span class="en">For outer body panels — ultra-light and rigid</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">الفايبرغلاس</span><span class="en">Fiberglass</span></strong><span class="ar">لصنع القوالب وألواح الجسم الهوائي</span><span class="en">For mold making and aerodynamic body panels</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">راتنج الإيبوكسي</span><span class="en">Epoxy Resin</span></strong><span class="ar">لعملية التصفيح والطبقات المركّبة</span><span class="en">For composite layup process and bonding</span></div></div>
+      <div class="help-acc-body">
+        <div class="help-acc-content">
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">ماكينة CNC للألمنيوم</span><span class="en">CNC Machining (Aluminum)</span></strong><span class="ar">تشغيل دقيق للقطع الهيكلية والمحاور</span><span class="en">Precision machining of structural parts & hubs</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">طابعة ثلاثية الأبعاد FDM/SLA</span><span class="en">3D Printer (FDM/SLA)</span></strong><span class="ar">نمذجة سريعة للقطع والقوالب المعقدة</span><span class="en">Rapid prototyping for parts, molds & complex geometry</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">معدات اللحام الدقيق</span><span class="en">Precision Welding Equipment</span></strong><span class="ar">لحام الإطار الهيكلي ومفاصل التعليق</span><span class="en">Frame welding & suspension joint fabrication</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">أدوات الألياف المركبة</span><span class="en">Composite Layup Tools</span></strong><span class="ar">كيس الفراغ وأدوات التشطيب للألياف</span><span class="en">Vacuum bag, peel ply & surface finishing tools</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">محطات عمل هندسية</span><span class="en">Engineering Workstations</span></strong><span class="ar">أجهزة وبرامج لمحاكاة CAD وFEA</span><span class="en">Hardware & software for CAD & FEA simulation</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">أدوات قياس دقيقة</span><span class="en">Precision Measurement Tools</span></strong><span class="ar">مقاييس ورنيه وأجهزة اختبار هندسية</span><span class="en">Calipers, gauges & engineering test instruments</span></div></div>
         </div>
       </div>
     </div>
 
-    <div class="acc-item" id="acc-drivetrain">
-      <button class="acc-header" onclick="toggleAcc('drivetrain')">
-        <div class="need-summary-icon" style="width:40px;height:40px;"><svg class="icon"><use href="#ic-settings"/></svg></div>
-        <div class="acc-title-wrap">
-          <div class="acc-title"><span class="ar">نظام الدفع والمحرك</span><span class="en">Drivetrain & Motor System</span></div>
-          <div class="acc-sub"><span class="ar">المحرك، وحدة التحكم، ناقل الحركة</span><span class="en">Motor, controller, transmission</span></div>
+    <div class="help-acc-item" id="hacc-build">
+      <button class="help-acc-header" onclick="toggleHelp('build')">
+        <div class="help-acc-icon"><svg class="icon icon-lg"><use href="#ic-wrench"/></svg></div>
+        <div class="help-acc-title-wrap">
+          <div class="help-acc-title"><span class="ar">تكاليف البناء الجارية</span><span class="en">Ongoing Build Cost</span></div>
+          <div class="help-acc-sub"><span class="ar">المواد الخام والمكونات الأساسية لبناء المركبة</span><span class="en">Raw materials and core components for building the vehicle</span></div>
         </div>
-        <svg class="acc-chevron icon"><use href="#ic-chevron-down"/></svg>
+        <svg class="help-acc-chevron icon"><use href="#ic-chevron-down"/></svg>
       </button>
-      <div class="acc-body">
-        <div class="acc-content">
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">محرك BLDC عالي الكفاءة</span><span class="en">High-Efficiency BLDC Motor</span></strong><span class="ar">محرك كهربائي بدون فرش — أقل احتكاكاً، أعلى كفاءةً</span><span class="en">Brushless DC motor — less friction, higher efficiency</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">وحدة تحكم بالمحرك</span><span class="en">Motor Controller (ESC)</span></strong><span class="ar">تحكم دقيق في الطاقة المُرسَلة إلى المحرك</span><span class="en">Precise control of power delivered to the motor</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">محاور وكرات دوران</span><span class="en">Bearings & Drive Hubs</span></strong><span class="ar">محاور خفيفة عالية الدقة لتقليل الاحتكاك</span><span class="en">Lightweight precision hubs to minimize rolling resistance</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">نظام التوجيه</span><span class="en">Steering System</span></strong><span class="ar">نظام توجيه خفيف وآمن وفق معايير المسابقة</span><span class="en">Lightweight, safe steering meeting competition safety standards</span></div></div>
+      <div class="help-acc-body">
+        <div class="help-acc-content">
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">سبيكة الألمنيوم 6061-T6</span><span class="en">Aluminum Alloy 6061-T6</span></strong><span class="ar">الإطار الهيكلي الرئيسي — متانة عالية وخفة وزن</span><span class="en">Main structural frame — high strength, low weight</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">ألياف الكربون وراتنج الإيبوكسي</span><span class="en">Carbon Fiber & Epoxy Resin</span></strong><span class="ar">ألواح الجسم الخارجي — خفيف وصلب للغاية</span><span class="en">Outer body panels — ultra-light and rigid</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">محرك BLDC عالي الكفاءة</span><span class="en">High-Efficiency BLDC Motor</span></strong><span class="ar">محرك بدون فرش — أقل احتكاكاً وأعلى كفاءة</span><span class="en">Brushless DC — less friction, maximum efficiency</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">حزمة بطارية ليثيوم 48V + BMS</span><span class="en">48V Li-Ion Battery Pack + BMS</span></strong><span class="ar">كثافة طاقة عالية مع نظام إدارة ذكي</span><span class="en">High energy density with intelligent management system</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">إطارات ميشلان للكفاءة</span><span class="en">Michelin Eco Tyres</span></strong><span class="ar">أقل مقاومة دوران في العالم لسباقات SEM</span><span class="en">World's lowest rolling resistance — purpose-built for SEM</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">إلكترونيات التحكم والحساسات</span><span class="en">Control Electronics & Sensors</span></strong><span class="ar">وحدة تحكم، DAQ، حساسات السرعة والطاقة، نظام السلامة</span><span class="en">MCU, DAQ, speed & power sensors, emergency safety system</span></div></div>
         </div>
       </div>
     </div>
 
-    <div class="acc-item" id="acc-energy">
-      <button class="acc-header" onclick="toggleAcc('energy')">
-        <div class="need-summary-icon" style="width:40px;height:40px;"><svg class="icon"><use href="#ic-battery"/></svg></div>
-        <div class="acc-title-wrap">
-          <div class="acc-title"><span class="ar">منظومة الطاقة والتخزين</span><span class="en">Energy Storage System</span></div>
-          <div class="acc-sub"><span class="ar">بطاريات ليثيوم، BMS، توصيلات</span><span class="en">Lithium batteries, BMS, wiring</span></div>
+    <div class="help-acc-item" id="hacc-logistics">
+      <button class="help-acc-header" onclick="toggleHelp('logistics')">
+        <div class="help-acc-icon"><svg class="icon icon-lg"><use href="#ic-plane"/></svg></div>
+        <div class="help-acc-title-wrap">
+          <div class="help-acc-title"><span class="ar">اللوجستيات</span><span class="en">Logistics</span></div>
+          <div class="help-acc-sub"><span class="ar">تكاليف السفر والشحن والمشاركة الرسمية في الدوحة 2027</span><span class="en">Travel, shipping & official participation costs for Doha 2027</span></div>
         </div>
-        <svg class="acc-chevron icon"><use href="#ic-chevron-down"/></svg>
+        <svg class="help-acc-chevron icon"><use href="#ic-chevron-down"/></svg>
       </button>
-      <div class="acc-body">
-        <div class="acc-content">
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">حزمة بطارية ليثيوم-أيون 48V</span><span class="en">48V Li-Ion Battery Pack</span></strong><span class="ar">كثافة طاقة عالية ووزن منخفض لتعظيم المسافة</span><span class="en">High energy density, low weight to maximize range</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">نظام إدارة البطارية (BMS)</span><span class="en">Battery Management System (BMS)</span></strong><span class="ar">مراقبة الشحن، الحماية، وتوازن الخلايا</span><span class="en">Charge monitoring, protection, and cell balancing</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">أسلاك وموصلات عالية الجودة</span><span class="en">High-Quality Wiring & Connectors</span></strong><span class="ar">توصيلات آمنة خفيفة الوزن وفق معايير السلامة</span><span class="en">Safe, lightweight connections meeting safety standards</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">وحدة تحكم طاقة ذكية</span><span class="en">Smart Power Control Unit</span></strong><span class="ar">تحكم ذكي في توزيع الطاقة لتقليل الاستهلاك</span><span class="en">Intelligent power distribution to minimize consumption</span></div></div>
+      <div class="help-acc-body">
+        <div class="help-acc-content">
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">تذاكر ذهاباً وإياباً — 18 عضواً</span><span class="en">Round-Trip Flights — 18 Members</span></strong><span class="ar">دمشق / إسطنبول ← الدوحة، قطر</span><span class="en">Damascus / Istanbul → Doha, Qatar</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">إقامة 7 ليالٍ في الدوحة</span><span class="en">7 Nights Accommodation — Doha</span></strong><span class="ar">فندق قريب من موقع السباق للفريق كاملاً</span><span class="en">Hotel near the race venue for the full team</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">شحن المركبة جواً أو بحراً</span><span class="en">Vehicle Freight — Air or Sea</span></strong><span class="ar">شحن المركبة المفككة مع معدات الحماية</span><span class="en">Disassembled vehicle with protective packaging</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">تأشيرات قطر والتأمين</span><span class="en">Qatar Visas & Insurance</span></strong><span class="ar">الإجراءات الرسمية لجميع أعضاء الفريق</span><span class="en">Official travel procedures for all team members</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">رسوم التسجيل والوثائق التقنية</span><span class="en">Registration Fees & Technical Docs</span></strong><span class="ar">رسوم شل البيئي الرسمية وإعداد الملفات التقنية</span><span class="en">Official SEM fees & technical documentation preparation</span></div></div>
+          <div class="help-item"><div class="hi-dot"></div><div class="hi-text"><strong><span class="ar">المواصلات المحلية في الدوحة</span><span class="en">Local Transport in Doha</span></strong><span class="ar">التنقل بين الفندق وموقع السباق طوال فترة المسابقة</span><span class="en">Transport between hotel and race venue throughout competition</span></div></div>
         </div>
       </div>
     </div>
 
-    <div class="acc-item" id="acc-wheels">
-      <button class="acc-header" onclick="toggleAcc('wheels')">
-        <div class="need-summary-icon" style="width:40px;height:40px;"><svg class="icon"><use href="#ic-zap-circle"/></svg></div>
-        <div class="acc-title-wrap">
-          <div class="acc-title"><span class="ar">العجلات والإطارات</span><span class="en">Wheels & Tyres</span></div>
-          <div class="acc-sub"><span class="ar">إطارات ميشلان متخصصة، محاور خفيفة</span><span class="en">Specialized Michelin tyres, lightweight hubs</span></div>
-        </div>
-        <svg class="acc-chevron icon"><use href="#ic-chevron-down"/></svg>
-      </button>
-      <div class="acc-body">
-        <div class="acc-content">
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">إطارات ميشلان للكفاءة</span><span class="en">Michelin Eco Tyres</span></strong><span class="ar">إطارات مخصصة لسباقات شل البيئي — أقل مقاومة دوران في العالم</span><span class="en">Purpose-built for Shell Eco-Marathon — world's lowest rolling resistance tyres</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">محاور عجلات من الألمنيوم</span><span class="en">Aluminum Wheel Hubs</span></strong><span class="ar">محاور خفيفة مصنوعة بدقة لتقليل الاحتكاك</span><span class="en">Precision-machined lightweight hubs to minimize friction</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">نظام توجيه أمامي مزدوج</span><span class="en">Dual Front Steering (Tadpole)</span></strong><span class="ar">تصميم Tadpole للاستقرار الأمثل والسيطرة</span><span class="en">Tadpole design for optimal stability and control</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">نظام التعليق الخفيف</span><span class="en">Lightweight Suspension</span></strong><span class="ar">تصميم بسيط وخفيف يحقق الامتثال للمعايير ويقلل الوزن</span><span class="en">Simple, lightweight design for compliance and weight reduction</span></div></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="acc-item" id="acc-electronics">
-      <button class="acc-header" onclick="toggleAcc('electronics')">
-        <div class="need-summary-icon" style="width:40px;height:40px;"><svg class="icon"><use href="#ic-cpu"/></svg></div>
-        <div class="acc-title-wrap">
-          <div class="acc-title"><span class="ar">الإلكترونيات وأنظمة المراقبة</span><span class="en">Electronics & Monitoring</span></div>
-          <div class="acc-sub"><span class="ar">حساسات، تحكم، مراقبة لحظية</span><span class="en">Sensors, control, real-time monitoring</span></div>
-        </div>
-        <svg class="acc-chevron icon"><use href="#ic-chevron-down"/></svg>
-      </button>
-      <div class="acc-body">
-        <div class="acc-content">
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">لوحة تحكم (MCU/ECU)</span><span class="en">Microcontroller (MCU/ECU)</span></strong><span class="ar">وحدة تحكم مركزية لجميع أنظمة المركبة</span><span class="en">Central control unit for all vehicle systems</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">نظام تسجيل البيانات (DAQ)</span><span class="en">Data Acquisition System (DAQ)</span></strong><span class="ar">تسجيل أداء المركبة لحظياً لتحسين الكفاءة</span><span class="en">Real-time vehicle performance recording for optimization</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">حساسات السرعة والطاقة</span><span class="en">Speed & Power Sensors</span></strong><span class="ar">قياس دقيق لكل الجهد، التيار، والسرعة</span><span class="en">Accurate measurement of voltage, current, and speed</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">نظام سلامة الطوارئ</span><span class="en">Emergency Safety System</span></strong><span class="ar">أنظمة قطع الطوارئ وفق معايير شل الصارمة</span><span class="en">Emergency cutoff systems per Shell's strict safety standards</span></div></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="acc-item" id="acc-manufacturing">
-      <button class="acc-header" onclick="toggleAcc('manufacturing')">
-        <div class="need-summary-icon" style="width:40px;height:40px;"><svg class="icon"><use href="#ic-wrench"/></svg></div>
-        <div class="acc-title-wrap">
-          <div class="acc-title"><span class="ar">خدمات التصنيع</span><span class="en">Manufacturing Services</span></div>
-          <div class="acc-sub"><span class="ar">CNC، طباعة 3D، معالجة المواد</span><span class="en">CNC machining, 3D printing, materials processing</span></div>
-        </div>
-        <svg class="acc-chevron icon"><use href="#ic-chevron-down"/></svg>
-      </button>
-      <div class="acc-body">
-        <div class="acc-content">
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">تشغيل CNC للألمنيوم</span><span class="en">CNC Machining (Aluminum)</span></strong><span class="ar">تشغيل دقيق للقطع الهيكلية والمحاور</span><span class="en">Precision machining of structural parts and hubs</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">طابعة ثلاثية الأبعاد</span><span class="en">3D Printing (FDM/SLA)</span></strong><span class="ar">نمذجة سريعة للقطع والقوالب والأجزاء المعقدة</span><span class="en">Rapid prototyping for parts, molds, and complex geometry</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">معدات الطرد المركزي بالألياف</span><span class="en">Composite Layup Equipment</span></strong><span class="ar">كيس الفراغ، ورق التشكيل، أدوات السطح</span><span class="en">Vacuum bag, peel ply, surface finishing tools</span></div></div>
-          <div class="acc-detail"><div class="acc-dot"></div><div class="acc-detail-text"><strong><span class="ar">خدمات الحام واللحام</span><span class="en">Welding & Joining Services</span></strong><span class="ar">لحام دقيق للإطار الهيكلي وتركيبات التعليق</span><span class="en">Precision welding for structural frame and suspension joints</span></div></div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</div>
-</section>
-
-<div class="divider"></div>
-
-<!-- WHY PARTNER -->
-<section class="sec" id="opportunity">
-<div class="container">
-  <span class="sec-label fu"><span class="ar">الفرصة</span><span class="en">The Opportunity</span></span>
-  <h2 class="sec-title fu d1">
-    <span class="ar">لماذا تشارك إيكو شاهين؟</span>
-    <span class="en">Why Partner With EcoShaheen?</span>
-  </h2>
-  <div class="opp-grid">
-    <div class="opp-card fu">
-      <div class="opp-card-icon"><svg class="icon icon-lg"><use href="#ic-flag"/></svg></div>
-      <h3><span class="ar">اكتب التاريخ</span><span class="en">Write History</span></h3>
-      <p><span class="ar">كن جزءاً من اللحظة الأولى التي تنافست فيها سوريا على المسرح الهندسي العالمي — علامتك التجارية ستكون جزءاً من هذه القصة إلى الأبد.</span><span class="en">Be part of Syria's first moment on the global engineering stage — your brand becomes permanently part of this story.</span></p>
-    </div>
-    <div class="opp-card fu d1">
-      <div class="opp-card-icon"><svg class="icon icon-lg"><use href="#ic-signal"/></svg></div>
-      <h3><span class="ar">الأضواء الدولية</span><span class="en">International Spotlight</span></h3>
-      <p><span class="ar">شل ملتزمة بتغطية إعلامية خاصة لفريقنا. شعارك يصل إلى ملايين المهتمين بالطاقة والهندسة حول العالم.</span><span class="en">Shell has committed to dedicated coverage for our team. Your logo reaches millions globally interested in energy, engineering, and sustainability.</span></p>
-    </div>
-    <div class="opp-card fu d2">
-      <div class="opp-card-icon"><svg class="icon icon-lg"><use href="#ic-leaf"/></svg></div>
-      <h3><span class="ar">قيم الاستدامة</span><span class="en">Sustainability Alignment</span></h3>
-      <p><span class="ar">اربط علامتك بكفاءة الطاقة والابتكار النظيف على أحد أهم منصات هذه القيم عالمياً.</span><span class="en">Align your brand with energy efficiency and clean innovation on one of the world's leading platforms for these values.</span></p>
-    </div>
-    <div class="opp-card fu">
-      <div class="opp-card-icon"><svg class="icon icon-lg"><use href="#ic-users"/></svg></div>
-      <h3><span class="ar">الوصول إلى الكفاءات</span><span class="en">Access Top Talent</span></h3>
-      <p><span class="ar">وصول مباشر إلى أبرز مهندسي سوريا من جامعة دمشق — قبل دخولهم سوق العمل.</span><span class="en">Direct access to Syria's brightest engineers from Damascus University — before they enter the job market.</span></p>
-    </div>
-    <div class="opp-card fu d1">
-      <div class="opp-card-icon"><svg class="icon icon-lg"><use href="#ic-star"/></svg></div>
-      <h3><span class="ar">الحضور الوطني</span><span class="en">National Narrative</span></h3>
-      <p><span class="ar">أظهر التزامك بدعم إعادة بناء المنظومة العلمية السورية — قصة مؤثرة لتمييز علامتك في أسواق المنطقة.</span><span class="en">Show your commitment to Syria's scientific rebuilding — a compelling narrative for CSR and regional brand positioning.</span></p>
-    </div>
-    <div class="opp-card fu d2">
-      <div class="opp-card-icon"><svg class="icon icon-lg"><use href="#ic-trending"/></svg></div>
-      <h3><span class="ar">ميزة الرائد الأول</span><span class="en">First-Mover Advantage</span></h3>
-      <p><span class="ar">هذا هو الفصل الأول من برنامج وطني أكبر — الرعاة الأوائل سيُكتب اسمهم في تاريخ الهندسة السورية.</span><span class="en">This is Chapter One of a larger national program — the first sponsors will be written permanently into Syrian engineering history.</span></p>
-    </div>
-  </div>
-  <div class="shell-callout fu">
-    <div class="shell-callout-icon"><svg class="icon icon-lg"><use href="#ic-signal"/></svg></div>
-    <div>
-      <h3><span class="ar">التزام شل بالتغطية الخاصة</span><span class="en">Shell's Dedicated Coverage Commitment</span></h3>
-      <p><span class="ar">أبدت شل اهتماماً خاصاً بتقديم <strong>تغطية إعلامية مميزة لفريق إيكو شاهين</strong> بوصفه أول فريق سوري — مما يجعل قصتنا من أبرز روايات دوحة 2027. كل علامة تجارية شريكة تحظى بمقعد في تلك الأضواء.</span><span class="en">Shell has expressed specific interest in providing <strong>dedicated media coverage for EcoShaheen</strong> as Syria's first-ever team — making our story one of the featured narratives of Doha 2027. Every partner brand sits front-row in that spotlight.</span></p>
-    </div>
   </div>
 </div>
 </section>
@@ -1073,106 +841,71 @@ footer{
 <div class="divider"></div>
 
 <!-- SPONSORSHIP TIERS -->
-<section class="sec alt" id="sponsorship">
+<section class="sec" id="sponsorship">
 <div class="container">
   <div class="sponsor-head">
     <span class="sec-label fu"><span class="ar">مستويات الشراكة</span><span class="en">Partnership Tiers</span></span>
     <h2 class="sec-title fu d1"><span class="ar">اختر دورك في التاريخ</span><span class="en">Choose Your Role in History</span></h2>
     <p class="sec-body fu d2"><span class="ar">رعايتك ليست مجرد دعم مالي — هي توقيعك على الفصل الأول من قصة ستُروى لأجيال.</span><span class="en">Your sponsorship isn't just financial support — it's your signature on the first chapter of a story told for generations.</span></p>
   </div>
-  <div class="tiers">
-    <div class="tier top fu">
-      <div class="tier-icon"><svg class="icon icon-lg"><use href="#ic-trophy"/></svg></div>
-      <div class="tier-name"><span class="ar">الراعي الرئيسي</span><span class="en">Title Sponsor</span></div>
-      <div class="tier-seats"><span class="ar">مقعد واحد فقط — حصري</span><span class="en">1 seat only — Exclusive</span></div>
-      <ul class="tier-perks">
-        <li><span class="ar">أكبر مساحة للشعار على المركبة في موقع بارز</span><span class="en">Largest logo on vehicle at the most prominent position</span></li>
-        <li><span class="ar">الشعار على جميع المنتجات الرسمية والخوذات</span><span class="en">Logo on all official merchandise and helmets</span></li>
-        <li><span class="ar">منشورات مخصصة — الشعار في كل المحتوى الرقمي</span><span class="en">Dedicated social posts — logo in all digital content</span></li>
-        <li><span class="ar">مُسمّى "الراعي الرئيسي" في كل التغطيات الإعلامية</span><span class="en">Named Title Sponsor in all press and Shell coverage</span></li>
-        <li><span class="ar">وصول لاستقطاب الكفاءات الهندسية في الدوحة 2027</span><span class="en">Talent recruitment access at Doha 2027</span></li>
-        <li><span class="ar">توثيق احترافي كامل بالفيديو والتصوير</span><span class="en">Full professional photo & video documentation</span></li>
+
+  <div class="tier-title-wrap fu">
+    <div>
+      <div class="tier-title-badge"><svg class="icon" style="width:14px;height:14px;"><use href="#ic-trophy"/></svg>&nbsp;<span class="ar">الراعي الرئيسي — حصري</span><span class="en">TITLE SPONSOR — EXCLUSIVE</span></div>
+      <h3><span class="ar">الراعي الرئيسي</span><span class="en">Title Sponsor</span></h3>
+      <div class="tier-seats-t"><span class="ar">مقعد واحد فقط — غير قابل للتكرار</span><span class="en">One seat only — never repeated</span></div>
+      <ul class="tier-title-perks">
+        <li><span class="ar">أكبر مساحة للشعار على المركبة في الموقع الأبرز</span><span class="en">Largest logo on vehicle at the most prominent position</span></li>
+        <li><span class="ar">الشعار على جميع المنتجات الرسمية والخوذات والزي</span><span class="en">Logo on all official merchandise, helmets & jerseys</span></li>
+        <li><span class="ar">مُسمّى "الراعي الرئيسي" في كل تغطيات شل الإعلامية</span><span class="en">Named Title Sponsor in all Shell media & press coverage</span></li>
+        <li><span class="ar">منشورات مخصصة وشعارك في كل المحتوى الرقمي</span><span class="en">Dedicated social content — logo in all digital media</span></li>
+        <li><span class="ar">وصول مباشر لاستقطاب الكفاءات الهندسية في الدوحة 2027</span><span class="en">Direct talent recruitment access at Doha 2027</span></li>
       </ul>
-      <a href="#contact" class="tier-btn b-primary"><span class="ar">احجز هذا المقعد</span><span class="en">Secure This Seat →</span></a>
     </div>
-    <div class="tier fu d1">
+    <div class="tier-title-cta">
+      <a href="#contact" class="btn-primary" style="white-space:nowrap;padding:16px 36px;font-size:16px;background:var(--gold-btn);color:var(--primary);">
+        <span class="ar">احجز هذا المقعد</span><span class="en">Secure This Seat →</span>
+      </a>
+      <p class="tier-title-price"><span class="ar">تواصل معنا للتفاصيل</span><span class="en">Contact us for details</span></p>
+    </div>
+  </div>
+
+  <div class="tiers-row">
+    <div class="tier fu">
       <div class="tier-icon"><svg class="icon icon-lg"><use href="#ic-star"/></svg></div>
       <div class="tier-name"><span class="ar">البلاتيني</span><span class="en">Platinum</span></div>
       <div class="tier-seats"><span class="ar">عدد محدود</span><span class="en">Limited seats</span></div>
       <ul class="tier-perks">
         <li><span class="ar">مساحة واضحة للشعار على المركبة</span><span class="en">Clear logo placement on vehicle</span></li>
         <li><span class="ar">الشعار في الجزء الأمامي من الزي الرسمي</span><span class="en">Logo on front of official team jersey</span></li>
-        <li><span class="ar">المواد الإعلامية الرسمية بعلامة الشراكة</span><span class="en">Official media materials with partner branding</span></li>
+        <li><span class="ar">المواد الإعلامية الرسمية بعلامة الشراكة</span><span class="en">Official media with partner branding</span></li>
         <li><span class="ar">زيارة الورشة + وصول لاستقطاب المواهب</span><span class="en">Workshop visit + talent recruitment access</span></li>
-        <li><span class="ar">مُدرَج في كل مراسلات المسابقة</span><span class="en">Included in all competition communications</span></li>
       </ul>
       <a href="#contact" class="tier-btn b-ghost"><span class="ar">تواصل معنا</span><span class="en">Get in Touch →</span></a>
     </div>
-    <div class="tier fu d2">
+    <div class="tier fu d1">
       <div class="tier-icon"><svg class="icon icon-lg"><use href="#ic-flag"/></svg></div>
       <div class="tier-name"><span class="ar">الذهبي</span><span class="en">Gold</span></div>
       <div class="tier-seats"><span class="ar">مفتوح</span><span class="en">Open</span></div>
       <ul class="tier-perks">
-        <li><span class="ar">مساحة مرئية للشعار على المركبة</span><span class="en">Visible logo placement on vehicle</span></li>
+        <li><span class="ar">مساحة مرئية للشعار على المركبة</span><span class="en">Visible logo on vehicle</span></li>
         <li><span class="ar">الشعار على الزي الرسمي للفريق</span><span class="en">Logo on official team jersey</span></li>
         <li><span class="ar">المواد الإعلامية الرسمية</span><span class="en">Official media materials with branding</span></li>
         <li><span class="ar">وصول للتعرف على الكفاءات الهندسية</span><span class="en">Access to connect with engineering talent</span></li>
       </ul>
       <a href="#contact" class="tier-btn b-ghost"><span class="ar">تواصل معنا</span><span class="en">Get in Touch →</span></a>
     </div>
-    <div class="tier fu d3">
+    <div class="tier fu d2">
       <div class="tier-icon"><svg class="icon icon-lg"><use href="#ic-wrench"/></svg></div>
-      <div class="tier-name"><span class="ar">الشريك الداعم</span><span class="en">In-Kind Partner</span></div>
-      <div class="tier-seats"><span class="ar">دعم عيني</span><span class="en">Support Sponsor</span></div>
+      <div class="tier-name"><span class="ar">الشريك العيني</span><span class="en">In-Kind Partner</span></div>
+      <div class="tier-seats"><span class="ar">مواد ومعدات وخدمات</span><span class="en">Materials, equipment & services</span></div>
       <ul class="tier-perks">
-        <li><span class="ar">الشعار على المركبة والزي الرسمي</span><span class="en">Logo on vehicle and official jersey</span></li>
-        <li><span class="ar">المواد الإعلامية الرسمية</span><span class="en">Official media materials with branding</span></li>
-        <li><span class="ar">دعم عيني: سفر، معدات، إقامة، مواد</span><span class="en">In-kind: travel, equipment, accommodation, materials</span></li>
-        <li><span class="ar">القيمة العينية تُحتسب ضمن المستوى المكافئ</span><span class="en">In-kind value counted at equivalent monetary tier</span></li>
+        <li><span class="ar">الشعار على المركبة والزي الرسمي</span><span class="en">Logo on vehicle and jersey</span></li>
+        <li><span class="ar">المواد الإعلامية بعلامة الشراكة</span><span class="en">Official media with partner branding</span></li>
+        <li><span class="ar">دعم عيني: سفر، معدات، مواد خام</span><span class="en">In-kind: travel, equipment, raw materials</span></li>
+        <li><span class="ar">القيمة العينية تُحتسب ضمن المستوى المكافئ</span><span class="en">In-kind value counted at equivalent tier</span></li>
       </ul>
       <a href="#contact" class="tier-btn b-ghost"><span class="ar">ناقش الخيارات</span><span class="en">Discuss Options →</span></a>
-    </div>
-  </div>
-</div>
-</section>
-
-<div class="divider"></div>
-
-<!-- BUDGET -->
-<section class="sec">
-<div class="container">
-  <span class="sec-label fu"><span class="ar">شفافية</span><span class="en">Transparency</span></span>
-  <h2 class="sec-title fu d1"><span class="ar">أين يذهب استثمارك؟</span><span class="en">Where Your Investment Goes</span></h2>
-  <div class="budget-grid">
-    <div class="b-card fu">
-      <div class="b-card-icon"><svg class="icon icon-lg"><use href="#ic-beaker"/></svg></div>
-      <h3><span class="ar">البنية التحتية والمختبر</span><span class="en">Infrastructure & Lab</span></h3>
-      <ul>
-        <li><span class="ar">مختبر مشترك — رواد سوريا وحاضنة نمو</span><span class="en">Joint lab — Ruwad Syria & Numu Incubator</span></li>
-        <li><span class="ar">الأدوات والمعدات الهندسية الأساسية</span><span class="en">Engineering tools & core equipment</span></li>
-        <li><span class="ar">أدوات التصنيع والقياس الدقيق</span><span class="en">Manufacturing & precision tools</span></li>
-        <li><span class="ar">محطات العمل والأنظمة التقنية الدائمة</span><span class="en">Permanent workstations & systems</span></li>
-      </ul>
-    </div>
-    <div class="b-card fu d1">
-      <div class="b-card-icon"><svg class="icon icon-lg"><use href="#ic-wrench"/></svg></div>
-      <h3><span class="ar">المركبة والتشغيل</span><span class="en">Vehicle & Operations</span></h3>
-      <ul>
-        <li><span class="ar">ألياف الكربون، الألمنيوم، المواد المركبة</span><span class="en">Carbon fiber, aluminum, composite materials</span></li>
-        <li><span class="ar">المحركات، البطاريات، الإلكترونيات</span><span class="en">Motors, batteries, electronics</span></li>
-        <li><span class="ar">الزي الرسمي للفريق ومواد الإعلام</span><span class="en">Team uniform & media production</span></li>
-        <li><span class="ar">فعاليات الإطلاق والحضور الرقمي</span><span class="en">Launch events & digital presence</span></li>
-      </ul>
-    </div>
-    <div class="b-card fu d2">
-      <div class="b-card-icon"><svg class="icon icon-lg"><use href="#ic-plane"/></svg></div>
-      <h3><span class="ar">المشاركة في الدوحة 2027</span><span class="en">Doha 2027 Participation</span></h3>
-      <ul>
-        <li><span class="ar">تذاكر ذهاباً وإياباً لـ 18 عضواً</span><span class="en">Round-trip flights for 18 members</span></li>
-        <li><span class="ar">إقامة 7 ليالٍ في الدوحة</span><span class="en">7 nights accommodation in Doha</span></li>
-        <li><span class="ar">شحن المركبة جواً أو بحراً</span><span class="en">Vehicle shipping — air or sea freight</span></li>
-        <li><span class="ar">التأمين، التأشيرات، واللوجستيات</span><span class="en">Insurance, visas & logistics</span></li>
-      </ul>
     </div>
   </div>
 </div>
@@ -1184,7 +917,7 @@ footer{
 <section class="gallery-sec">
   <div class="gallery-head">
     <span class="sec-label fu"><span class="ar">الفريق</span><span class="en">The Team</span></span>
-    <h2 class="sec-title fu d1"><span class="ar">أشخاب خلف الرؤية</span><span class="en">People Behind the Vision</span></h2>
+    <h2 class="sec-title fu d1"><span class="ar">أشخاص خلف الرؤية</span><span class="en">People Behind the Vision</span></h2>
   </div>
   <div class="gallery-grid">
     <div class="g-img featured"><img src="shell%20eco%20marathon%20pics/1.jpg" alt="" loading="lazy"></div>
@@ -1210,8 +943,8 @@ footer{
         <span class="en">Where the Vehicle Is Built</span>
       </h2>
       <p class="sec-body fu d2">
-        <span class="ar">فريق إيكو شاهين يعمل ويبني من مختبرات <strong>EvoTech Incubator</strong> — الحاضنة التقنية الشريكة التشغيلية للفريق، والبيئة المتكاملة التي تجمع الأدوات والتقنية والكفاءات تحت سقف واحد في دمشق.</span>
-        <span class="en">EcoShaheen works and builds from <strong>EvoTech Incubator</strong> — the team's technical and operational partner, providing an integrated environment of tools, technology, and talent under one roof in Damascus.</span>
+        <span class="ar">فريق إيكو شاهين يعمل ويبني من مختبرات <strong>EvoTech Incubator</strong> — الحاضنة التقنية الشريكة التشغيلية للفريق في دمشق.</span>
+        <span class="en">EcoShaheen works and builds from <strong>EvoTech Incubator</strong> — the team's technical and operational partner in Damascus.</span>
       </p>
       <div class="lab-info-card fu d2">
         <div class="lab-row">
@@ -1221,15 +954,14 @@ footer{
         <div class="lab-row">
           <div class="lab-row-icon"><svg class="icon"><use href="#ic-external"/></svg></div>
           <div class="lab-row-text">
-            <a href="https://evo-tech.sy" target="_blank" rel="noopener">
-              evo-tech.sy
+            <a href="https://evo-tech.sy" target="_blank" rel="noopener">evo-tech.sy
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-inline-start:4px;opacity:0.6;"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
             </a>
           </div>
         </div>
         <div class="lab-row">
           <div class="lab-row-icon"><svg class="icon"><use href="#ic-wrench"/></svg></div>
-          <div class="lab-row-text"><span class="ar">الشريك التقني والتشغيلي لفريق إيكو شاهين</span><span class="en">Technical & Operational Partner for EcoShaheen</span></div>
+          <div class="lab-row-text"><span class="ar">الشريك التقني والتشغيلي</span><span class="en">Technical & Operational Partner</span></div>
         </div>
       </div>
     </div>
@@ -1242,38 +974,60 @@ footer{
 
 <div class="divider"></div>
 
-<!-- PARTNERS -->
+<!-- PARTNERS — light background, natural logo colors -->
 <section class="partners-sec">
 <div class="container">
   <div class="partners-head">
     <span class="sec-label fu"><span class="ar">شركاؤنا</span><span class="en">Our Partners</span></span>
-    <h2 class="sec-title fu d1"><span class="ar">بدعم من أبرز المؤسسات السورية</span><span class="en">Backed by Syria's Leading Institutions</span></h2>
+    <h2 class="sec-title fu d1"><span class="ar">بدعم من أبرز المؤسسات</span><span class="en">Backed by Leading Institutions</span></h2>
+    <p class="partners-hint fu d2"><span class="ar">مرّر الماوس فوق الشعار لمعرفة المزيد</span><span class="en">Hover over a logo to learn more</span></p>
   </div>
   <div class="partners-row">
-    <div class="partner fu">
-      <img src="logos/ruwad_initiativd-removebg-preview.png" alt="Ruwad Syria" class="p-logo">
-      <div class="p-role"><span class="ar">الشريك المؤسِّس والمُمكِّن</span><span class="en">Founding & Enabling Partner</span></div>
+
+    <div class="partner-wrap fu">
+      <div class="partner">
+        <img src="logos/ruwad_initiativd-removebg-preview.png" alt="Ruwad Syria" class="p-logo">
+        <div class="p-name"><span class="ar">رواد سوريا</span><span class="en">Ruwad Syria</span></div>
+      </div>
+      <div class="partner-tooltip">
+        <span class="ar">مبادرة رواد سوريا — الشريك المؤسِّس والمُمكِّن الرئيسي. تدعم ريادة الأعمال والابتكار التقني في سوريا.</span>
+        <span class="en">Ruwad Syria Initiative — founding and main enabling partner. Supports entrepreneurship and technical innovation in Syria.</span>
+      </div>
     </div>
-    <div class="partner fu d1">
-      <img src="logos/ecoshaheen-removebg-preview.png" alt="EcoShaheen" class="p-logo">
-      <div class="p-role"><span class="ar">الفريق</span><span class="en">The Team</span></div>
+
+    <div class="partner-wrap fu d1">
+      <div class="partner">
+        <img src="logos/eveotech_incubator-removebg-preview.png" alt="EvoTech Incubator" class="p-logo">
+        <div class="p-name">EvoTech Incubator</div>
+      </div>
+      <div class="partner-tooltip">
+        <span class="ar">حاضنة EvoTech — الشريك التقني والتشغيلي. توفر المختبر والأدوات والبيئة التقنية الكاملة لبناء المركبة في دمشق.</span>
+        <span class="en">EvoTech Incubator — technical & operational partner. Provides the lab, tools, and full technical environment for building the vehicle in Damascus.</span>
+      </div>
     </div>
-    <div class="partner fu d2">
-      <img src="logos/damascusuni-removebg-preview.png" alt="Damascus University" class="p-logo">
-      <div class="p-role"><span class="ar">الشريك الأكاديمي</span><span class="en">Academic Partner</span></div>
+
+    <div class="partner-wrap fu d2">
+      <div class="partner">
+        <img src="logos/damascusuni-removebg-preview.png" alt="Damascus University" class="p-logo">
+        <div class="p-name"><span class="ar">جامعة دمشق</span><span class="en">Damascus University</span></div>
+      </div>
+      <div class="partner-tooltip">
+        <span class="ar">جامعة دمشق — الشريك الأكاديمي الرسمي. أعرق جامعات سوريا وصاحبة الإشراف الأكاديمي على المشاركة.</span>
+        <span class="en">Damascus University — official academic partner. Syria's oldest university, providing academic oversight for the competition.</span>
+      </div>
     </div>
-    <div class="partner fu d3">
-      <img src="logos/college_of_engineering-removebg-preview.png" alt="College of Engineering" class="p-logo">
-      <div class="p-role"><span class="ar">كلية الهندسة الميكانيكية والكهربائية</span><span class="en">College of Engineering</span></div>
+
+    <div class="partner-wrap fu d3">
+      <div class="partner">
+        <img src="logos/college_of_engineering-removebg-preview.png" alt="College of Engineering" class="p-logo">
+        <div class="p-name"><span class="ar">كلية الهندسة</span><span class="en">College of Engineering</span></div>
+      </div>
+      <div class="partner-tooltip">
+        <span class="ar">كلية الهندسة الميكانيكية والكهربائية — جامعة دمشق. مصدر الكفاءات الهندسية والداعم الأكاديمي التقني.</span>
+        <span class="en">College of Mechanical & Electrical Engineering — Damascus University. Source of engineering talent and technical academic support.</span>
+      </div>
     </div>
-    <div class="partner fu d4">
-      <img src="logos/eveotech_incubator-removebg-preview.png" alt="Evotech Incubator" class="p-logo">
-      <div class="p-role"><span class="ar">الشريك التقني والتشغيلي</span><span class="en">Technical & Operational Partner</span></div>
-    </div>
-    <div class="partner fu d4">
-      <img src="logos/shell_eco_marathon-removebg-preview.png" alt="Shell Eco-Marathon" class="p-logo">
-      <div class="p-role"><span class="ar">منظِّم المسابقة</span><span class="en">Competition Organizer</span></div>
-    </div>
+
   </div>
 </div>
 </section>
@@ -1287,8 +1041,8 @@ footer{
       <span class="en">Syria Returns to the Stage.</span>
     </h2>
     <p class="sec-body fu d2">
-      <span class="ar">رعايتك ليست مجرد دعم مالي — هي توقيعك على الفصل الأول من قصة سيُحدَّث عنها لسنوات. كن جزءاً من اللحظة التي سيذكرها التاريخ.</span>
-      <span class="en">Your sponsorship isn't just financial support — it's your signature on the first chapter of a story that will be told for years. Be part of the moment history will remember.</span>
+      <span class="ar">رعايتك ليست مجرد دعم مالي — هي توقيعك على الفصل الأول من قصة سيُتحدث عنها لسنوات.</span>
+      <span class="en">Your sponsorship isn't just financial support — it's your signature on the first chapter of a story that will be told for years.</span>
     </p>
     <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;" class="fu d3">
       <a href="mailto:ecoshaheen@du.edu.sy" class="btn-primary"><span class="ar">أرسل رسالة</span><span class="en">Get in Touch</span></a>
@@ -1311,11 +1065,11 @@ footer{
 <footer>
   <img src="logos/ecoshaheen-removebg-preview.png" alt="EcoShaheen" class="f-logo">
   <p class="f-text">
-    <span class="ar">© 2025 DU إيكو شاهين — جامعة دمشق. أول فريق سوري في تاريخ شل البيئي.</span>
-    <span class="en">© 2025 DU EcoShaheen — Damascus University. Syria's first team in Shell Eco-Marathon history.</span>
+    <span class="ar">© 2025 DU إيكو شاهين — جامعة دمشق.</span>
+    <span class="en">© 2025 DU EcoShaheen — Damascus University.</span>
   </p>
   <div class="f-links">
-    <a href="#about"><span class="ar">عن الفريق</span><span class="en">About</span></a>
+    <a href="#competition"><span class="ar">المسابقة</span><span class="en">Competition</span></a>
     <a href="#timeline"><span class="ar">الخارطة</span><span class="en">Timeline</span></a>
     <a href="#sponsorship"><span class="ar">الرعاية</span><span class="en">Sponsorship</span></a>
     <a href="#contact"><span class="ar">تواصل</span><span class="en">Contact</span></a>
@@ -1323,7 +1077,6 @@ footer{
 </footer>
 
 <script>
-// Language toggle
 let lang = 'ar';
 function toggleLang() {
   lang = lang === 'ar' ? 'en' : 'ar';
@@ -1347,20 +1100,12 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 });
 
-// Accordion
-function toggleAcc(id) {
-  const item = document.getElementById('acc-' + id);
+// Help section accordion
+function toggleHelp(id) {
+  const item = document.getElementById('hacc-' + id);
   const isOpen = item.classList.contains('open');
-  // Close all
-  document.querySelectorAll('.acc-item.open').forEach(i => i.classList.remove('open'));
-  // Open if was closed
+  document.querySelectorAll('.help-acc-item.open').forEach(i => i.classList.remove('open'));
   if (!isOpen) item.classList.add('open');
-}
-function openAcc(id) {
-  const item = document.getElementById('acc-' + id);
-  document.querySelectorAll('.acc-item.open').forEach(i => i.classList.remove('open'));
-  item.classList.add('open');
-  item.scrollIntoView({behavior:'smooth', block:'nearest'});
 }
 </script>
 </body>
